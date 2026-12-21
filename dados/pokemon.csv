@@ -12,7 +12,7 @@
 260;Swampert;S;Hoenn;water|ground;100;110;90;85;90;60;535;medium_slow;72;74;49;Waterfall|Earthquake|Ice Punch|Muddy Water;Waterfall|Surf|Water Pulse|Earthquake;Adamant;Lonely;
 373;Salamence;S;Hoenn;dragon|flying;95;135;80;110;80;100;600;slow;89;86;41;Bite|Crunch|Dragon Claw|Earthquake;Aerial Ace|Dragon Claw|Double-Edge|Crunch;Naughty;Adamant;
 257;Blaziken;S;Hoenn;fire|fighting;80;120;70;110;70;80;530;medium_slow;72;79;30;Flamethrower|Blaze Kick|Fire Punch|Brick Break;Sky Uppercut|Brick Break|Flamethrower|Blaze Kick;Modest;Lonely;Bulk Up (61.7%)
-94;Gengar;A;Kanto;ghost|poison;60;65;60;130;75;110;500;medium_slow;83;83;22;Shadow Ball|Shadow Punch|Dark Pulse|Thunder;Shadow Ball|Thunderbolt|Sludge Bomb|Thunder;Timid;Modest;Curse (-31.5%)
+94;Gengar;A;Kanto;ghost|poison;60;65;60;130;75;110;500;medium_slow;83;83;22;Shadow Ball|Shadow Punch|Dark Pulse|Thunder;Shadow Ball|Thunderbolt|Sludge Bomb|Thunder;Timid;Modest;Curse (-41.2%)
 9;Blastoise;A;Kanto;water;79;83;100;85;105;78;530;medium_slow;56;63;44;Bite|Surf|Waterfall|Earthquake;Surf|Water Pulse|Waterfall|Skull Bash;Brave;Lonely;
 135;Jolteon;A;Kanto;electric;65;65;60;110;95;130;525;medium_fast;100;87;27;Thunderbolt|Thunder|Shadow Ball|Discharge;ThunderShock|Thunderbolt|Thunder|Quick Attack;Modest;Mild;Agility (-21.5%)
 142;Aerodactyl;A;Kanto;rock|flying;80;105;65;60;75;130;515;slow;66;77;30;Bite|Aerial Ace|Wing Attack|Fly;Aerial Ace|Wing Attack|Earthquake|Fly;Relaxed;Adamant;Agility (-15%)
@@ -29,7 +29,7 @@
 254;Sceptile;A;Hoenn;grass;70;85;65;105;85;120;530;medium_slow;84;98;28;Leaf Blade|Energy Ball|SolarBeam|Giga Drain;Leaf Blade|Energy Ball|SolarBeam|Quick Attack;Modest;Lonely;Agility (-21.9%)
 68;Machamp;B;Kanto;fighting;90;130;80;65;85;55;505;medium_slow;69;67;40;Brick Break|Submission|Vital Throw|Revenge;Submission|Brick Break|Low Kick|Vital Throw;Quiet;Adamant;
 3;Venusaur;B;Kanto;grass|poison;80;82;83;100;100;80;525;medium_slow;78;81;40;Power Whip|Energy Ball|SolarBeam|Giga Drain;Energy Ball|Power Whip|SolarBeam|Sludge Bomb;Modest;Mild;Growth (2.2%)
-143;Snorlax;B;Kanto;normal;160;110;65;65;110;30;540;slow;51;47;76;Body Slam|Strength|Headbutt|Covet;Body Slam|Strength|Headbutt|Earthquake;Naive;Adamant;Belly Drum (87.2%)
+143;Snorlax;B;Kanto;normal;160;110;65;65;110;30;540;slow;51;47;76;Body Slam|Strength|Headbutt|Covet;Body Slam|Strength|Headbutt|Earthquake;Naive;Adamant;Belly Drum (24.8%)
 59;Arcanine;B;Kanto;fire;90;110;80;100;80;95;555;slow;63;61;39;Bite|Play Rough|Aerial Ace|Overheat;Flame Wheel|Flamethrower|Strength|Play Rough;Adamant;Lonely;Agility (-10.7%)
 121;Starmie;B;Kanto;water|psychic;60;75;85;100;85;115;520;slow;69;87;28;Thunderbolt|Surf|Thunder|Psychic;Surf|BubbleBeam|Water Pulse|Hydro Pump;Gentle;Modest;
 87;Dewgong;B;Kanto;water|ice;90;70;80;70;95;70;475;medium_fast;48;59;43;Aurora Beam|Surf|Waterfall|Ice Beam;Surf|Water Pulse|Waterfall|Ice Beam;Modest;Mild;

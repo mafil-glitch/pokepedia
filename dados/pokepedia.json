@@ -4200,6 +4200,7 @@
     "Ice Beam": "TM (tmbox)",
     "Hyper Beam": "relembrar Nv 57",
     "Strength": "HM (loja)",
+    "Dragon Rage": "relembrar Nv 22",
     "Thunderbolt": "TM (tmbox)",
     "Earthquake": "TM (tmbox)",
     "Agility": "relembrar Nv 36",
@@ -8640,7 +8641,7 @@
      "Ice Punch",
      "ThunderPunch"
     ],
-    "ganho_estimado_pct": -31.5,
+    "ganho_estimado_pct": -41.2,
     "acoes_gastas_pct": 8
    },
    "fonte_dos_golpes": {
@@ -14431,7 +14432,7 @@
      "Strength",
      "Headbutt"
     ],
-    "ganho_estimado_pct": 87.2,
+    "ganho_estimado_pct": 24.8,
     "acoes_gastas_pct": 6
    },
    "fonte_dos_golpes": {

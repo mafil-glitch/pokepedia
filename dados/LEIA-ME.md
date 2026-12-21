@@ -25,4 +25,4 @@ Gerado em 2026-12-20. Site: https://mafil-glitch.github.io/pokepedia/
 - Novo golpe Discharge (Eletrico, especial, 80, circulo r2, recarga 5 s) para 20 especies eletricas
 - Elite Four: desvio 50% -> 38% (igual ao 8o ginasio)
 
-IV total 163-186 da ate +5% em todos os atributos (selectStyle $O); o modelo ainda nao aplica
+Bonus de IV total: de 163 a 185 sobe aos poucos ate +2,5% em todos os atributos; com IV 186 (perfeito) e +5% (selectStyle:9785). As builds daqui nao mudam com isso.
