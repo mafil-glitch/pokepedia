@@ -1,45 +1,45 @@
 ﻿dex;nome;tier;regiao;tipos;hp;atk;def;spa;spd;spe;bst;curva_xp;nota_farm_0a100;nota_pvp_0a100;nota_tanque_0a100;farm_com_tm;pvp_com_tm;natureza_farm;natureza_pvp;buff_pvp
-149;Dragonite;S;Kanto;dragon|flying;91;134;95;100;100;80;600;slow;65;81;48;Dragon Claw|Aerial Ace|Wing Attack|ThunderPunch;Aerial Ace|Dragon Claw|Wing Attack|Waterfall;Adamant;Adamant;
-6;Charizard;S;Kanto;fire|flying;78;84;78;109;85;100;534;medium_slow;78;65;34;Fire Punch|Flamethrower|Wing Attack|Fire Blast;Aerial Ace|Wing Attack|Flamethrower|Fire Punch;Lax;Lonely;
-65;Alakazam;S;Kanto;psychic;55;50;45;135;85;120;490;medium_slow;59;80;19;Shadow Ball|Psybeam|Psychic|Future Sight;Shadow Ball|Psybeam|Psychic|Future Sight;Lonely;Modest;Calm Mind (3.4%)
-130;Gyarados;S;Kanto;water|flying;95;125;79;60;100;81;540;slow;64;76;46;Bite|Waterfall|Thunder|Earthquake;Waterfall|Strength|Surf|Earthquake;Timid;Lonely;Dragon Dance (9.8%)
-107;Hitmonchan;S;Kanto;fighting;50;105;79;35;110;76;455;medium_fast;49;68;26;ThunderPunch|Ice Punch|Fire Punch|Earthquake;Sky Uppercut|Brick Break|Revenge|Earthquake;Lax;Adamant;
-76;Golem;S;Kanto;rock|ground;80;110;130;55;65;45;485;medium_slow;45;67;42;Rock Blast|Fire Punch|Earthquake|Flamethrower;Magnitude|Double-Edge|Rock Blast|Earthquake;Rash;Adamant;
-248;Tyranitar;S;Johto;rock|dark;100;134;110;95;100;61;600;slow;98;74;57;Crunch|Bite|Pursuit|Rock Slide;Bite|Crunch|Dragon Claw|Rock Slide;Adamant;Adamant;
-230;Kingdra;S;Johto;water|dragon;75;95;95;95;95;85;540;medium_fast;67;84;39;Surf|Water Pulse|Waterfall|Blizzard;Surf|Water Pulse|Waterfall|Hydro Pump;Lonely;Mild;Dragon Dance (-53.8%)
-282;Gardevoir;S;Hoenn;psychic|fairy;68;65;65;125;115;80;518;slow;62;92;33;Moonblast|Psychic|Future Sight|Dazzling Gleam;Moonblast|Dazzling Gleam|Psychic|Future Sight;Adamant;Modest;Calm Mind (11.1%)
-376;Metagross;S;Hoenn;steel|psychic;80;135;130;95;90;70;600;slow;82;69;48;Meteor Mash|Shadow Ball|Ice Punch|ThunderPunch;Meteor Mash|Brick Break|Ice Punch|ThunderPunch;Modest;Adamant;
-260;Swampert;S;Hoenn;water|ground;100;110;90;85;90;60;535;medium_slow;70;76;49;Waterfall|Earthquake|Ice Punch|Dive;Waterfall|Surf|Water Pulse|Earthquake;Adamant;Lonely;
-373;Salamence;S;Hoenn;dragon|flying;95;135;80;110;80;100;600;slow;89;89;41;Bite|Crunch|Dragon Claw|Earthquake;Aerial Ace|Dragon Claw|Double-Edge|Crunch;Naughty;Adamant;
-257;Blaziken;S;Hoenn;fire|fighting;80;120;70;110;70;80;530;medium_slow;72;81;30;Blaze Kick|Fire Punch|Flamethrower|Sky Uppercut;Sky Uppercut|Brick Break|Flamethrower|Blaze Kick;Mild;Lonely;Bulk Up (16.6%)
-94;Gengar;A;Kanto;ghost|poison;60;65;60;130;75;110;500;medium_slow;83;86;22;Shadow Ball|Shadow Punch|Dark Pulse|Thunder;Shadow Ball|Thunderbolt|Thunder|Sludge Bomb;Timid;Modest;
-9;Blastoise;A;Kanto;water;79;83;100;85;105;78;530;medium_slow;56;66;44;Bite|Waterfall|Surf|Earthquake;Surf|Water Pulse|Waterfall|Skull Bash;Brave;Mild;
-135;Jolteon;A;Kanto;electric;65;65;60;110;95;130;525;medium_fast;100;86;27;Shadow Ball|Thunder|Thunderbolt|Discharge;ThunderShock|Thunderbolt|Thunder|Discharge;Quiet;Modest;
-142;Aerodactyl;A;Kanto;rock|flying;80;105;65;60;75;130;515;slow;66;79;30;Bite|Aerial Ace|Wing Attack|Fly;Aerial Ace|Wing Attack|Earthquake|Fly;Relaxed;Adamant;
-196;Espeon;A;Johto;psychic;65;65;60;130;95;110;525;medium_fast;55;71;27;Shadow Ball|Psybeam|Psychic|Swift;Shadow Ball|Psybeam|Psychic|Confusion;Bold;Modest;
-214;Heracross;A;Johto;bug|fighting;80;125;75;40;95;85;500;slow;65;84;37;Megahorn|Brick Break|Strength|Earthquake;Brick Break|Take Down|Megahorn|Earthquake;Bold;Adamant;
-160;Feraligatr;A;Johto;water;85;105;100;79;83;78;530;medium_slow;75;69;42;Bite|Waterfall|Ice Punch|Surf;Waterfall|Surf|Dragon Claw|Water Pulse;Modest;Lonely;
-181;Ampharos;A;Johto;electric;90;75;75;115;90;55;500;medium_slow;96;75;40;Thunder|Thunderbolt|ThunderPunch|Discharge;Thunderbolt|Thunder|Discharge|Dazzling Gleam;Modest;Modest;
-212;Scizor;A;Johto;bug|steel;70;130;100;55;80;65;500;medium_fast;51;47;34;Metal Claw|Pursuit|Aerial Ace|Strength;Aerial Ace|Slash|Wing Attack|Strength;Bold;Adamant;Swords Dance (38.4%)
-289;Slaking;A;Hoenn;normal;110;130;100;95;65;70;570;slow;81;70;49;Faint Attack|Shadow Ball|Ice Punch|ThunderPunch;Slash|Strength|Play Rough|Ice Punch;Modest;Adamant;
-323;Camerupt;A;Hoenn;fire|ground;70;100;70;105;75;40;460;medium_fast;57;65;27;Flamethrower|Eruption|Fire Blast|Rock Slide;Magnitude|Flamethrower|Earthquake|Eruption;Quiet;Lonely;
-350;Milotic;A;Hoenn;water;95;60;79;100;125;81;540;erratic;55;78;52;Surf|Water Pulse|Swift|Hydro Pump;Surf|Water Pulse|Waterfall|Hydro Pump;Adamant;Mild;
-359;Absol;A;Hoenn;dark;65;130;60;75;60;75;465;medium_slow;64;56;21;Bite|Shadow Ball|Thunderbolt|Thunder;Bite|Aerial Ace|Iron Tail|Strength;Modest;Adamant;Swords Dance (46.2%)
-365;Walrein;A;Hoenn;ice|water;110;80;90;95;90;65;530;medium_slow;57;73;54;Surf|Ice Beam|Waterfall|Earthquake;Surf|Water Pulse|Waterfall|Ice Beam;Adamant;Mild;
-254;Sceptile;A;Hoenn;grass;70;85;65;105;85;120;530;medium_slow;84;100;28;Leaf Blade|Energy Ball|SolarBeam|Giga Drain;Leaf Blade|Energy Ball|SolarBeam|Giga Drain;Modest;Mild;
-68;Machamp;B;Kanto;fighting;90;130;80;65;85;55;505;medium_slow;69;71;40;Brick Break|Submission|Vital Throw|Revenge;Submission|Brick Break|Vital Throw|Earthquake;Quiet;Adamant;
-3;Venusaur;B;Kanto;grass|poison;80;82;83;100;100;80;525;medium_slow;78;86;40;Power Whip|Energy Ball|Giga Drain|SolarBeam;Energy Ball|Power Whip|SolarBeam|Giga Drain;Modest;Mild;
-143;Snorlax;B;Kanto;normal;160;110;65;65;110;30;540;slow;56;49;76;Body Slam|Strength|Headbutt|ThunderPunch;Body Slam|Strength|Headbutt|Earthquake;Rash;Adamant;
-59;Arcanine;B;Kanto;fire;90;110;80;100;80;95;555;slow;70;64;39;Bite|Iron Tail|Play Rough|Overheat;Flame Wheel|Take Down|Flamethrower|Play Rough;Quiet;Lonely;
-121;Starmie;B;Kanto;water|psychic;60;75;85;100;85;115;520;slow;69;90;28;Thunderbolt|Surf|Thunder|Psychic;Surf|BubbleBeam|Water Pulse|Hydro Pump;Sassy;Modest;
-87;Dewgong;B;Kanto;water|ice;90;70;80;70;95;70;475;medium_fast;43;61;43;Aurora Beam|Waterfall|Ice Beam|Blizzard;Surf|Water Pulse|Waterfall|Ice Beam;Quiet;Mild;
-112;Rhydon;B;Kanto;ground|rock;105;130;120;45;45;40;485;slow;37;71;47;ThunderPunch|Rock Blast|Megahorn|Stomp;Rock Blast|Earthquake|ThunderPunch|Megahorn;Naughty;Adamant;
-229;Houndoom;B;Johto;dark|fire;75;90;50;110;80;95;500;slow;79;70;26;Bite|Faint Attack|Crunch|Shadow Ball;Bite|Crunch|Flamethrower|SolarBeam;Quiet;Mild;
-227;Skarmory;B;Johto;steel|flying;65;80;140;40;70;70;465;slow;47;41;37;Steel Wing|Aerial Ace|Air Cutter|Fly;Aerial Ace|Peck|Steel Wing|Fly;Adamant;Adamant;
-242;Blissey;B;Johto;normal;255;10;10;75;135;55;540;fast;41;43;100;Shadow Ball|Thunder|Psychic|Blizzard;Thunderbolt|SolarBeam|Ice Beam|Thunder;Bold;Modest;
-319;Sharpedo;B;Hoenn;water|dark;70;120;40;95;40;95;460;slow;82;99;15;Bite|Crunch|Waterfall|Ice Beam;Crunch|Waterfall|Surf|Earthquake;Modest;Lonely;
-334;Altaria;B;Hoenn;dragon|flying;75;70;90;70;105;80;490;erratic;62;54;40;Dragon Claw|Sky Attack|Flamethrower|Earthquake;Aerial Ace|Dragon Claw|Sky Attack|SolarBeam;Adamant;Lonely;Dragon Dance (24.4%)
-348;Armaldo;B;Hoenn;rock|bug;75;125;100;70;80;45;495;erratic;53;56;37;Iron Tail|Aerial Ace|Rock Blast|Earthquake;Rock Blast|Brick Break|Strength|Earthquake;Naughty;Adamant;
-326;Grumpig;B;Hoenn;psychic;80;45;65;90;110;80;470;fast;41;46;38;Shadow Ball|Psybeam|Psychic|Swift;Shadow Ball|Psybeam|Psywave|Psychic;Timid;Modest;
-310;Manectric;B;Hoenn;electric;70;75;60;105;60;105;475;slow;88;81;23;Thunderbolt|Thunder|Spark|Discharge;Thunderbolt|Spark|Thunder|Discharge;Modest;Mild;
-306;Aggron;B;Hoenn;steel|rock;70;110;180;60;60;50;530;slow;62;51;45;Metal Claw|Iron Tail|Ice Punch|ThunderPunch;Iron Tail|Double-Edge|Dragon Claw|Brick Break;Naughty;Adamant;
+149;Dragonite;S;Kanto;dragon|flying;91;134;95;100;100;80;600;slow;65;79;48;Outrage|Dragon Claw|Wing Attack|Earthquake;Aerial Ace|Dragon Claw|Wing Attack|Waterfall;Naive;Adamant;Agility (-8.2%)
+6;Charizard;S;Kanto;fire|flying;78;84;78;109;85;100;534;medium_slow;78;63;34;Flamethrower|Wing Attack|Fire Punch|Fire Blast;Aerial Ace|Wing Attack|Flamethrower|Fire Punch;Quiet;Lonely;
+65;Alakazam;S;Kanto;psychic;55;50;45;135;85;120;490;medium_slow;59;78;19;Shadow Ball|Psybeam|Psychic|Future Sight;Shadow Ball|Psybeam|Psychic|Future Sight;Lonely;Modest;Calm Mind (37.9%)
+130;Gyarados;S;Kanto;water|flying;95;125;79;60;100;81;540;slow;64;73;46;Bite|Waterfall|Thunder|Earthquake;Waterfall|Strength|Surf|Earthquake;Modest;Lonely;Dragon Dance (82.8%)
+107;Hitmonchan;S;Kanto;fighting;50;105;79;35;110;76;455;medium_fast;30;100;26;Pursuit|ThunderPunch|Ice Punch|Mach Punch;Mach Punch|Sky Uppercut|Brick Break|Revenge;Lax;Adamant;Agility (-17.5%)
+76;Golem;S;Kanto;rock|ground;80;110;130;55;65;45;485;medium_slow;45;65;42;Rock Blast|Fire Punch|Earthquake|Flamethrower;Magnitude|Double-Edge|Rock Blast|Earthquake;Quiet;Adamant;
+248;Tyranitar;S;Johto;rock|dark;100;134;110;95;100;61;600;slow;98;72;57;Crunch|Bite|Pursuit|Rock Slide;Bite|Crunch|Dragon Claw|Rock Slide;Adamant;Adamant;
+230;Kingdra;S;Johto;water|dragon;75;95;95;95;95;85;540;medium_fast;67;81;39;Surf|Water Pulse|Waterfall|Blizzard;Surf|Water Pulse|Waterfall|Hydro Pump;Lonely;Mild;Agility (-21%)
+282;Gardevoir;S;Hoenn;psychic|fairy;68;65;65;125;115;80;518;slow;62;89;33;Moonblast|Psychic|Future Sight|Dazzling Gleam;Moonblast|Dazzling Gleam|Psychic|Future Sight;Adamant;Modest;Calm Mind (48.1%)
+376;Metagross;S;Hoenn;steel|psychic;80;135;130;95;90;70;600;slow;80;64;48;Metal Claw|Meteor Mash|Ice Punch|ThunderPunch;Metal Claw|Meteor Mash|Ice Punch|ThunderPunch;Modest;Adamant;Agility (-10.3%)
+260;Swampert;S;Hoenn;water|ground;100;110;90;85;90;60;535;medium_slow;72;74;49;Waterfall|Earthquake|Ice Punch|Muddy Water;Waterfall|Surf|Water Pulse|Earthquake;Adamant;Lonely;
+373;Salamence;S;Hoenn;dragon|flying;95;135;80;110;80;100;600;slow;89;86;41;Bite|Crunch|Dragon Claw|Earthquake;Aerial Ace|Dragon Claw|Double-Edge|Crunch;Naughty;Adamant;
+257;Blaziken;S;Hoenn;fire|fighting;80;120;70;110;70;80;530;medium_slow;72;79;30;Flamethrower|Blaze Kick|Fire Punch|Brick Break;Sky Uppercut|Brick Break|Flamethrower|Blaze Kick;Modest;Lonely;Bulk Up (61.7%)
+94;Gengar;A;Kanto;ghost|poison;60;65;60;130;75;110;500;medium_slow;83;83;22;Shadow Ball|Shadow Punch|Dark Pulse|Thunder;Shadow Ball|Thunderbolt|Sludge Bomb|Thunder;Timid;Modest;Curse (-31.5%)
+9;Blastoise;A;Kanto;water;79;83;100;85;105;78;530;medium_slow;56;63;44;Bite|Surf|Waterfall|Earthquake;Surf|Water Pulse|Waterfall|Skull Bash;Brave;Lonely;
+135;Jolteon;A;Kanto;electric;65;65;60;110;95;130;525;medium_fast;100;87;27;Thunderbolt|Thunder|Shadow Ball|Discharge;ThunderShock|Thunderbolt|Thunder|Quick Attack;Modest;Mild;Agility (-21.5%)
+142;Aerodactyl;A;Kanto;rock|flying;80;105;65;60;75;130;515;slow;66;77;30;Bite|Aerial Ace|Wing Attack|Fly;Aerial Ace|Wing Attack|Earthquake|Fly;Relaxed;Adamant;Agility (-15%)
+196;Espeon;A;Johto;psychic;65;65;60;130;95;110;525;medium_fast;55;75;27;Shadow Ball|Psychic|Confusion|Swift;Shadow Ball|Psybeam|Psychic|Quick Attack;Timid;Mild;
+214;Heracross;A;Johto;bug|fighting;80;125;75;40;95;85;500;slow;65;81;37;Megahorn|Brick Break|Strength|Earthquake;Brick Break|Take Down|Megahorn|Earthquake;Bold;Adamant;
+160;Feraligatr;A;Johto;water;85;105;100;79;83;78;530;medium_slow;67;67;42;Bite|Waterfall|Surf|Aerial Ace;Waterfall|Surf|Dragon Claw|Water Pulse;Quiet;Lonely;
+181;Ampharos;A;Johto;electric;90;75;75;115;90;55;500;medium_slow;96;72;40;Thunder|Thunderbolt|ThunderPunch|Discharge;Thunderbolt|Thunder|Discharge|Dazzling Gleam;Modest;Modest;
+212;Scizor;A;Johto;bug|steel;70;130;100;55;80;65;500;medium_fast;40;69;34;Metal Claw|Pursuit|False Swipe|Quick Attack;Metal Claw|Aerial Ace|Quick Attack|Strength;Jolly;Adamant;Swords Dance (41%)
+289;Slaking;A;Hoenn;normal;110;130;100;95;65;70;570;slow;81;68;49;Faint Attack|Shadow Ball|Ice Punch|ThunderPunch;Slash|Strength|Play Rough|Ice Punch;Modest;Adamant;
+323;Camerupt;A;Hoenn;fire|ground;70;100;70;105;75;40;460;medium_fast;57;63;27;Flamethrower|Eruption|Fire Blast|Rock Slide;Magnitude|Flamethrower|Earthquake|Eruption;Modest;Lonely;
+350;Milotic;A;Hoenn;water;95;60;79;100;125;81;540;erratic;55;75;52;Surf|Water Pulse|Swift|Hydro Pump;Surf|Water Pulse|Waterfall|Hydro Pump;Adamant;Mild;
+359;Absol;A;Hoenn;dark;65;130;60;75;60;75;465;medium_slow;64;79;21;Bite|Shadow Ball|Iron Tail|Thunder;Bite|Quick Attack|Iron Tail|Strength;Mild;Adamant;Swords Dance (50.1%)
+365;Walrein;A;Hoenn;ice|water;110;80;90;95;90;65;530;medium_slow;57;71;54;Surf|Ice Beam|Waterfall|Earthquake;Surf|Water Pulse|Waterfall|Ice Beam;Adamant;Mild;
+254;Sceptile;A;Hoenn;grass;70;85;65;105;85;120;530;medium_slow;84;98;28;Leaf Blade|Energy Ball|SolarBeam|Giga Drain;Leaf Blade|Energy Ball|SolarBeam|Quick Attack;Modest;Lonely;Agility (-21.9%)
+68;Machamp;B;Kanto;fighting;90;130;80;65;85;55;505;medium_slow;69;67;40;Brick Break|Submission|Vital Throw|Revenge;Submission|Brick Break|Low Kick|Vital Throw;Quiet;Adamant;
+3;Venusaur;B;Kanto;grass|poison;80;82;83;100;100;80;525;medium_slow;78;81;40;Power Whip|Energy Ball|SolarBeam|Giga Drain;Energy Ball|Power Whip|SolarBeam|Sludge Bomb;Modest;Mild;Growth (2.2%)
+143;Snorlax;B;Kanto;normal;160;110;65;65;110;30;540;slow;51;47;76;Body Slam|Strength|Headbutt|Covet;Body Slam|Strength|Headbutt|Earthquake;Naive;Adamant;Belly Drum (87.2%)
+59;Arcanine;B;Kanto;fire;90;110;80;100;80;95;555;slow;63;61;39;Bite|Play Rough|Aerial Ace|Overheat;Flame Wheel|Flamethrower|Strength|Play Rough;Adamant;Lonely;Agility (-10.7%)
+121;Starmie;B;Kanto;water|psychic;60;75;85;100;85;115;520;slow;69;87;28;Thunderbolt|Surf|Thunder|Psychic;Surf|BubbleBeam|Water Pulse|Hydro Pump;Gentle;Modest;
+87;Dewgong;B;Kanto;water|ice;90;70;80;70;95;70;475;medium_fast;48;59;43;Aurora Beam|Surf|Waterfall|Ice Beam;Surf|Water Pulse|Waterfall|Ice Beam;Modest;Mild;
+112;Rhydon;B;Kanto;ground|rock;105;130;120;45;45;40;485;slow;37;62;47;ThunderPunch|Rock Blast|Megahorn|Stomp;Rock Blast|Earthquake|ThunderPunch|Fire Punch;Naughty;Adamant;
+229;Houndoom;B;Johto;dark|fire;75;90;50;110;80;95;500;slow;70;68;26;Faint Attack|Crunch|Shadow Ball|Pursuit;Crunch|Flamethrower|SolarBeam|Sludge Bomb;Modest;Mild;Howl (6.4%)
+227;Skarmory;B;Johto;steel|flying;65;80;140;40;70;70;465;slow;45;40;37;Steel Wing|Peck|Air Cutter|Fly;Aerial Ace|Peck|Steel Wing|Fly;Brave;Adamant;Agility (-6.3%)
+242;Blissey;B;Johto;normal;255;10;10;75;135;55;540;fast;41;41;100;Shadow Ball|Thunder|Psychic|Blizzard;Thunderbolt|SolarBeam|Ice Beam|Thunder;Bold;Modest;
+319;Sharpedo;B;Hoenn;water|dark;70;120;40;95;40;95;460;slow;76;95;15;Bite|Crunch|Waterfall|Strength;Crunch|Waterfall|Surf|Earthquake;Modest;Lonely;Agility (-14.5%)
+334;Altaria;B;Hoenn;dragon|flying;75;70;90;70;105;80;490;erratic;62;53;40;Dragon Claw|Flamethrower|Sky Attack|Earthquake;Aerial Ace|Dragon Claw|Sky Attack|SolarBeam;Adamant;Lonely;Dragon Dance (107.1%)
+348;Armaldo;B;Hoenn;rock|bug;75;125;100;70;80;45;495;erratic;49;50;37;Metal Claw|Iron Tail|Aerial Ace|Earthquake;Metal Claw|Rock Blast|Brick Break|Earthquake;Brave;Adamant;
+326;Grumpig;B;Hoenn;psychic;80;45;65;90;110;80;470;fast;41;44;38;Shadow Ball|Psybeam|Psychic|Swift;Shadow Ball|Psybeam|Psywave|Psychic;Timid;Modest;
+310;Manectric;B;Hoenn;electric;70;75;60;105;60;105;475;slow;88;79;23;Thunderbolt|Thunder|Spark|Discharge;Thunderbolt|Spark|Thunder|Discharge;Modest;Mild;Howl (-9.9%)
+306;Aggron;B;Hoenn;steel|rock;70;110;180;60;60;50;530;slow;62;47;45;Metal Claw|Iron Tail|Ice Punch|ThunderPunch;Metal Claw|Iron Tail|Double-Edge|Dragon Claw;Naughty;Adamant;

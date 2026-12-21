@@ -17,6 +17,7 @@
 22;Vine Whip;grass;fisico;45;;100;3;melee;false;1;hit
 23;Stomp;normal;fisico;65;;100;3;circle;true;1;recuo no alvo (30%, 0,5 s)
 24;Double Kick;fighting;fisico;30;;100;1.3;melee;false;2;double hit
+27;Rolling Kick;fighting;fisico;60;;85;4;cone;true;1;"recuo no alvo (30%, 0,5 s); acerta 85%"
 29;Headbutt;normal;fisico;70;;100;2.7;melee;false;1;recuo no alvo (30%, 0,5 s)
 30;Horn Attack;normal;fisico;65;;100;1.6;melee;false;1;hit
 31;Fury Attack;normal;fisico;15;;85;2;melee;false;3;multi hit
@@ -41,32 +42,36 @@
 62;Aurora Beam;ice;especial;65;;100;3;beam;true;1;mudanca de atributo no alvo (10%, 10 s)
 63;Hyper Beam;normal;especial;150;;90;10;beam;true;1;recharge
 64;Peck;flying;fisico;35;;100;1.1;melee;false;1;hit
+65;Drill Peck;flying;fisico;80;;100;2;melee;false;1;hit
 66;Submission;fighting;fisico;80;;80;2;melee;false;1;recoil
 67;Low Kick;fighting;fisico;1;;100;3;dash;false;1;low kick
 69;Seismic Toss;fighting;fisico;1;dano = nivel;100;2;melee;false;1;level damage
 70;Strength;normal;fisico;80;;100;3;melee;false;1;hit
 71;Absorb;grass;especial;20;;100;2;homing;false;1;absorb
-72;Mega Drain;grass;especial;40;;100;4;homing;false;1;absorb
 73;Leech Seed;grass;status;;;90;12;projectile;false;1;"dreno no alvo (100%, 10 s); acerta 90%"
 74;Growth;normal;status;;;;3;self;false;1;mudanca de atributo em si (100%, 10 s)
 75;Razor Leaf;grass;fisico;55;;95;2.4;cone;true;1;high critical
 76;SolarBeam;grass;especial;120;;100;6;beam;true;1;solar beam
 79;Sleep Powder;grass;status;;;75;10;cone;true;1;"sono no alvo (100%, 2,5 s); acerta 75%"
+80;Petal Dance;grass;especial;70;;100;2;rampage;false;3;confusao em si (100%, 4 s)
 82;Dragon Rage;dragon;especial;1;dano fixo 40;100;6;beam;true;1;dragon rage
 84;ThunderShock;electric;especial;40;;100;1.3;projectile;false;1;paralisia no alvo (10%, 6 s)
 85;Thunderbolt;electric;especial;95;;100;4;beam;true;1;paralisia no alvo (10%, 6 s)
 87;Thunder;electric;especial;120;;70;6;area;true;1;"paralisia no alvo (30%, 6 s); acerta 70%"
 88;Rock Throw;rock;fisico;50;;90;2.7;projectile;false;1;hit
 89;Earthquake;ground;fisico;100;;100;6;circle;true;1;earthquake
-90;Fissure;ground;fisico;1;nocaute se nivel >= alvo;30;15;beam;true;1;ohko
 93;Confusion;psychic;especial;50;;100;4;homing;false;1;confusao no alvo (10%, 4 s)
 94;Psychic;psychic;especial;90;;100;6;circle;true;1;mudanca de atributo no alvo (10%, 10 s)
 95;Hypnosis;psychic;status;;;60;10;projectile;false;1;"sono no alvo (100%, 2,5 s); acerta 60%"
+96;Meditate;psychic;status;;;;3;self;false;1;mudanca de atributo em si (100%, 10 s)
+97;Agility;psychic;status;;;;4;self;false;1;mudanca de atributo em si (100%, 10 s)
 98;Quick Attack;normal;fisico;40;;100;1.3;dash;false;1;quick attack
 101;Night Shade;ghost;especial;1;dano = nivel;100;2.7;projectile;false;1;level damage
 105;Recover;normal;status;;;;20;self;false;1;cura
+106;Harden;normal;status;;;;4;self;false;1;mudanca de atributo em si (100%, 10 s)
 108;Smokescreen;normal;status;;;100;6;cone;true;1;mudanca de atributo no alvo (100%, 10 s)
 111;Defense Curl;normal;status;;;;3;self;false;1;mudanca de atributo em si (100%, 10 s)
+112;Barrier;psychic;status;;;;4;self;false;1;mudanca de atributo em si (100%, 10 s)
 116;Focus Energy;normal;status;;;;20;self;false;1;focus energy
 121;Egg Bomb;normal;fisico;100;;75;6;area;true;1;hit
 122;Lick;ghost;fisico;20;;100;1.3;melee;false;1;paralisia no alvo (30%, 6 s)
@@ -79,22 +84,28 @@
 143;Sky Attack;flying;fisico;140;;90;8;dash;false;1;"recuo no alvo (30%, 0,5 s); acerta 90%"
 145;Bubble;water;especial;20;;100;2;cone;true;1;mudanca de atributo no alvo (10%, 10 s)
 149;Psywave;psychic;especial;1;dano = nivel x 0,5-1,5;80;2.7;homing;false;1;psywave
+153;Explosion;normal;fisico;250;;100;30;circle;true;1;explosion
 154;Fury Swipes;normal;fisico;18;;80;2.7;melee;false;3;multi hit
 157;Rock Slide;rock;fisico;75;;90;6;area;true;1;"recuo no alvo (30%, 0,5 s); acerta 90%"
 163;Slash;normal;fisico;70;;100;2;melee;false;1;high critical
 172;Flame Wheel;fire;fisico;60;;100;1.6;dash;false;1;queimadura no alvo (10%, 8 s)
+174;Curse;mystery;status;;;;12;homing;false;1;mudanca de atributo em si (100%, 10 s)
 179;Reversal;fighting;fisico;1;;100;2.7;melee;false;1;flail
 181;Powder Snow;ice;especial;40;;100;2.4;cone;true;1;congelamento no alvo (10%, 2 s)
 183;Mach Punch;fighting;fisico;40;;100;1.3;dash;false;1;quick attack
 185;Faint Attack;dark;fisico;60;;;2;homing;false;1;always hit
+187;Belly Drum;normal;status;;;;30;self;false;1;mudanca de atributo em si (100%, 10 s)
 188;Sludge Bomb;poison;especial;90;;100;6;area;true;1;veneno no alvo (30%, 10 s)
 189;Mud-Slap;ground;especial;20;;100;4;projectile;false;1;mudanca de atributo no alvo (100%, 10 s)
+190;Octazooka;water;especial;65;;85;4;projectile;false;1;"mudanca de atributo no alvo (50%, 10 s); acerta 85%"
+195;Perish Song;normal;especial;120;;;30;circle;true;1;perish song
 196;Icy Wind;ice;especial;55;;95;4;cone;true;1;"mudanca de atributo no alvo (100%, 10 s); acerta 95%"
 200;Outrage;dragon;fisico;90;;100;2.7;rampage;false;3;confusao em si (100%, 4 s)
 202;Giga Drain;grass;especial;75;;100;5;homing;false;1;absorb
 205;Rollout;rock;fisico;30;;90;2;dash;false;1;rollout
 206;False Swipe;normal;fisico;40;;100;1;melee;false;1;false swipe
 209;Spark;electric;fisico;65;;100;3;circle;true;1;paralisia no alvo (30%, 6 s)
+210;Fury Cutter;bug;fisico;10;;95;2;melee;false;1;fury cutter
 211;Steel Wing;steel;fisico;70;;90;1.8;melee;false;1;"mudanca de atributo em si (10%, 10 s); acerta 90%"
 222;Magnitude;ground;fisico;1;poder sorteado 10-150;100;2.7;circle;true;1;magnitude
 224;Megahorn;bug;fisico;120;;85;6;dash;false;1;hit
@@ -112,27 +123,36 @@
 247;Shadow Ball;ghost;especial;80;;100;2.7;homing;false;1;mudanca de atributo no alvo (20%, 10 s)
 248;Future Sight;psychic;especial;80;;90;6;area;true;1;future sight
 249;Rock Smash;fighting;fisico;20;;100;2;melee;false;1;mudanca de atributo no alvo (50%, 10 s)
+254;Stockpile;normal;status;;;;4;self;false;1;mudanca de atributo em si (100%, 20 s)
+255;Spit Up;normal;especial;100;;100;6;projectile;false;1;spit up
+257;Heat Wave;fire;especial;100;;90;6;cone;true;1;"queimadura no alvo (10%, 8 s); acerta 90%"
 264;Focus Punch;fighting;fisico;150;;100;6;melee;false;1;focus punch
+265;SmellingSalt;normal;fisico;60;;100;4;melee;false;1;smellingsalt
 279;Revenge;fighting;fisico;60;;100;4;melee;false;1;revenge
 280;Brick Break;fighting;fisico;75;;100;2.7;melee;false;1;brick break
 284;Eruption;fire;especial;150;;100;12;circle;true;1;eruption
 291;Dive;water;fisico;60;;100;8;leap;true;1;semi invulnerable
 299;Blaze Kick;fire;fisico;85;;90;4;melee;false;1;"queimadura no alvo (10%, 8 s); acerta 90%"
 300;Mud Sport;ground;status;;;100;20;field;false;1;aura em si (100%, 15 s)
+306;Crush Claw;normal;fisico;75;;95;4;melee;false;1;"mudanca de atributo no alvo (50%, 10 s); acerta 95%"
 309;Meteor Mash;steel;fisico;100;;85;4;melee;false;1;"mudanca de atributo em si (20%, 10 s); acerta 85%"
 310;Astonish;ghost;fisico;30;;100;2.7;melee;false;1;recuo no alvo (30%, 0,5 s)
 314;Air Cutter;flying;especial;55;;95;2.4;cone;true;1;high critical
 315;Overheat;fire;especial;140;;90;12;cone;true;1;"mudanca de atributo em si (100%, 10 s); acerta 90%"
+318;Silver Wind;bug;especial;60;;100;12;cone;true;1;mudanca de atributo em si (10%, 10 s)
 325;Shadow Punch;ghost;fisico;60;;;2;melee;false;1;always hit
+326;Extrasensory;psychic;especial;80;;100;2;homing;false;1;recuo no alvo (10%, 0,5 s)
 327;Sky Uppercut;fighting;fisico;85;;90;2.7;melee;false;1;sky uppercut
 329;Sheer Cold;ice;especial;1;nocaute se nivel >= alvo;30;15;homing;false;1;ohko
 330;Muddy Water;water;especial;95;;85;6;cone;true;1;"mudanca de atributo no alvo (30%, 10 s); acerta 85%"
 332;Aerial Ace;flying;fisico;60;;;2;dash;false;1;always hit
+336;Howl;normal;status;;;;3;self;false;1;mudanca de atributo em si (100%, 10 s)
 337;Dragon Claw;dragon;fisico;80;;100;2.7;melee;false;1;hit
 339;Bulk Up;fighting;status;;;;6;self;false;1;mudanca de atributo em si (100%, 10 s)
 340;Bounce;flying;fisico;85;;85;8;leap;true;1;"paralisia no alvo (30%, 6 s); acerta 85%"
 341;Mud Shot;ground;especial;55;;95;2.7;projectile;false;1;"mudanca de atributo no alvo (100%, 10 s); acerta 95%"
 343;Covet;normal;fisico;40;;100;1;melee;false;1;thief
+345;Magical Leaf;grass;especial;60;;;3;homing;false;1;always hit
 347;Calm Mind;psychic;status;;;;6;self;false;1;mudanca de atributo em si (100%, 10 s)
 348;Leaf Blade;grass;fisico;90;;100;2.7;melee;false;1;high critical
 349;Dragon Dance;dragon;status;;;;6;self;false;1;mudanca de atributo em si (100%, 10 s)

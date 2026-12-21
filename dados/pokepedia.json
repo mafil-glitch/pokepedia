@@ -671,6 +671,20 @@
    "efeito": "double hit"
   },
   {
+   "id": 27,
+   "nome": "Rolling Kick",
+   "tipo": "fighting",
+   "categoria": "fisico",
+   "poder": 60,
+   "regra_dano": null,
+   "precisao": 85,
+   "recarga_s": 4,
+   "forma": "cone",
+   "acerta_varios": true,
+   "golpes_por_uso": 1,
+   "efeito": "recuo no alvo (30%, 0,5 s); acerta 85%"
+  },
+  {
    "id": 29,
    "nome": "Headbutt",
    "tipo": "normal",
@@ -1007,6 +1021,20 @@
    "efeito": "hit"
   },
   {
+   "id": 65,
+   "nome": "Drill Peck",
+   "tipo": "flying",
+   "categoria": "fisico",
+   "poder": 80,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 2,
+   "forma": "melee",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "hit"
+  },
+  {
    "id": 66,
    "nome": "Submission",
    "tipo": "fighting",
@@ -1071,20 +1099,6 @@
    "regra_dano": null,
    "precisao": 100,
    "recarga_s": 2,
-   "forma": "homing",
-   "acerta_varios": false,
-   "golpes_por_uso": 1,
-   "efeito": "absorb"
-  },
-  {
-   "id": 72,
-   "nome": "Mega Drain",
-   "tipo": "grass",
-   "categoria": "especial",
-   "poder": 40,
-   "regra_dano": null,
-   "precisao": 100,
-   "recarga_s": 4,
    "forma": "homing",
    "acerta_varios": false,
    "golpes_por_uso": 1,
@@ -1159,6 +1173,20 @@
    "acerta_varios": true,
    "golpes_por_uso": 1,
    "efeito": "sono no alvo (100%, 2,5 s); acerta 75%"
+  },
+  {
+   "id": 80,
+   "nome": "Petal Dance",
+   "tipo": "grass",
+   "categoria": "especial",
+   "poder": 70,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 2,
+   "forma": "rampage",
+   "acerta_varios": false,
+   "golpes_por_uso": 3,
+   "efeito": "confusao em si (100%, 4 s)"
   },
   {
    "id": 82,
@@ -1245,20 +1273,6 @@
    "efeito": "earthquake"
   },
   {
-   "id": 90,
-   "nome": "Fissure",
-   "tipo": "ground",
-   "categoria": "fisico",
-   "poder": 1,
-   "regra_dano": "nocaute se nivel >= alvo",
-   "precisao": 30,
-   "recarga_s": 15,
-   "forma": "beam",
-   "acerta_varios": true,
-   "golpes_por_uso": 1,
-   "efeito": "ohko"
-  },
-  {
    "id": 93,
    "nome": "Confusion",
    "tipo": "psychic",
@@ -1299,6 +1313,34 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "sono no alvo (100%, 2,5 s); acerta 60%"
+  },
+  {
+   "id": 96,
+   "nome": "Meditate",
+   "tipo": "psychic",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 3,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
+  },
+  {
+   "id": 97,
+   "nome": "Agility",
+   "tipo": "psychic",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 4,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
   },
   {
    "id": 98,
@@ -1343,6 +1385,20 @@
    "efeito": "cura"
   },
   {
+   "id": 106,
+   "nome": "Harden",
+   "tipo": "normal",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 4,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
+  },
+  {
    "id": 108,
    "nome": "Smokescreen",
    "tipo": "normal",
@@ -1365,6 +1421,20 @@
    "regra_dano": null,
    "precisao": null,
    "recarga_s": 3,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
+  },
+  {
+   "id": 112,
+   "nome": "Barrier",
+   "tipo": "psychic",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 4,
    "forma": "self",
    "acerta_varios": false,
    "golpes_por_uso": 1,
@@ -1539,6 +1609,20 @@
    "efeito": "psywave"
   },
   {
+   "id": 153,
+   "nome": "Explosion",
+   "tipo": "normal",
+   "categoria": "fisico",
+   "poder": 250,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 30,
+   "forma": "circle",
+   "acerta_varios": true,
+   "golpes_por_uso": 1,
+   "efeito": "explosion"
+  },
+  {
    "id": 154,
    "nome": "Fury Swipes",
    "tipo": "normal",
@@ -1593,6 +1677,20 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "queimadura no alvo (10%, 8 s)"
+  },
+  {
+   "id": 174,
+   "nome": "Curse",
+   "tipo": "mystery",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 12,
+   "forma": "homing",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
   },
   {
    "id": 179,
@@ -1651,6 +1749,20 @@
    "efeito": "always hit"
   },
   {
+   "id": 187,
+   "nome": "Belly Drum",
+   "tipo": "normal",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 30,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
+  },
+  {
    "id": 188,
    "nome": "Sludge Bomb",
    "tipo": "poison",
@@ -1677,6 +1789,34 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "mudanca de atributo no alvo (100%, 10 s)"
+  },
+  {
+   "id": 190,
+   "nome": "Octazooka",
+   "tipo": "water",
+   "categoria": "especial",
+   "poder": 65,
+   "regra_dano": null,
+   "precisao": 85,
+   "recarga_s": 4,
+   "forma": "projectile",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo no alvo (50%, 10 s); acerta 85%"
+  },
+  {
+   "id": 195,
+   "nome": "Perish Song",
+   "tipo": "normal",
+   "categoria": "especial",
+   "poder": 120,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 30,
+   "forma": "circle",
+   "acerta_varios": true,
+   "golpes_por_uso": 1,
+   "efeito": "perish song"
   },
   {
    "id": 196,
@@ -1761,6 +1901,20 @@
    "acerta_varios": true,
    "golpes_por_uso": 1,
    "efeito": "paralisia no alvo (30%, 6 s)"
+  },
+  {
+   "id": 210,
+   "nome": "Fury Cutter",
+   "tipo": "bug",
+   "categoria": "fisico",
+   "poder": 10,
+   "regra_dano": null,
+   "precisao": 95,
+   "recarga_s": 2,
+   "forma": "melee",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "fury cutter"
   },
   {
    "id": 211,
@@ -2001,6 +2155,48 @@
    "efeito": "mudanca de atributo no alvo (50%, 10 s)"
   },
   {
+   "id": 254,
+   "nome": "Stockpile",
+   "tipo": "normal",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 4,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 20 s)"
+  },
+  {
+   "id": 255,
+   "nome": "Spit Up",
+   "tipo": "normal",
+   "categoria": "especial",
+   "poder": 100,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 6,
+   "forma": "projectile",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "spit up"
+  },
+  {
+   "id": 257,
+   "nome": "Heat Wave",
+   "tipo": "fire",
+   "categoria": "especial",
+   "poder": 100,
+   "regra_dano": null,
+   "precisao": 90,
+   "recarga_s": 6,
+   "forma": "cone",
+   "acerta_varios": true,
+   "golpes_por_uso": 1,
+   "efeito": "queimadura no alvo (10%, 8 s); acerta 90%"
+  },
+  {
    "id": 264,
    "nome": "Focus Punch",
    "tipo": "fighting",
@@ -2013,6 +2209,20 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "focus punch"
+  },
+  {
+   "id": 265,
+   "nome": "SmellingSalt",
+   "tipo": "normal",
+   "categoria": "fisico",
+   "poder": 60,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 4,
+   "forma": "melee",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "smellingsalt"
   },
   {
    "id": 279,
@@ -2099,6 +2309,20 @@
    "efeito": "aura em si (100%, 15 s)"
   },
   {
+   "id": 306,
+   "nome": "Crush Claw",
+   "tipo": "normal",
+   "categoria": "fisico",
+   "poder": 75,
+   "regra_dano": null,
+   "precisao": 95,
+   "recarga_s": 4,
+   "forma": "melee",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo no alvo (50%, 10 s); acerta 95%"
+  },
+  {
    "id": 309,
    "nome": "Meteor Mash",
    "tipo": "steel",
@@ -2155,6 +2379,20 @@
    "efeito": "mudanca de atributo em si (100%, 10 s); acerta 90%"
   },
   {
+   "id": 318,
+   "nome": "Silver Wind",
+   "tipo": "bug",
+   "categoria": "especial",
+   "poder": 60,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 12,
+   "forma": "cone",
+   "acerta_varios": true,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (10%, 10 s)"
+  },
+  {
    "id": 325,
    "nome": "Shadow Punch",
    "tipo": "ghost",
@@ -2167,6 +2405,20 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "always hit"
+  },
+  {
+   "id": 326,
+   "nome": "Extrasensory",
+   "tipo": "psychic",
+   "categoria": "especial",
+   "poder": 80,
+   "regra_dano": null,
+   "precisao": 100,
+   "recarga_s": 2,
+   "forma": "homing",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "recuo no alvo (10%, 0,5 s)"
   },
   {
    "id": 327,
@@ -2223,6 +2475,20 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "always hit"
+  },
+  {
+   "id": 336,
+   "nome": "Howl",
+   "tipo": "normal",
+   "categoria": "status",
+   "poder": null,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 3,
+   "forma": "self",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "mudanca de atributo em si (100%, 10 s)"
   },
   {
    "id": 337,
@@ -2293,6 +2559,20 @@
    "acerta_varios": false,
    "golpes_por_uso": 1,
    "efeito": "thief"
+  },
+  {
+   "id": 345,
+   "nome": "Magical Leaf",
+   "tipo": "grass",
+   "categoria": "especial",
+   "poder": 60,
+   "regra_dano": null,
+   "precisao": null,
+   "recarga_s": 3,
+   "forma": "homing",
+   "acerta_varios": false,
+   "golpes_por_uso": 1,
+   "efeito": "always hit"
   },
   {
    "id": 347,
@@ -3595,7 +3875,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 65,
-   "nota_pvp_0a100": 81,
+   "nota_pvp_0a100": 79,
    "nota_tanque_0a100": 48,
    "farm": {
     "cacas_de_referencia": [
@@ -3638,34 +3918,34 @@
     ],
     "com_tm": [
      {
-      "id": 337,
-      "nome": "Dragon Claw"
+      "id": 200,
+      "nome": "Outrage"
      },
      {
-      "id": 332,
-      "nome": "Aerial Ace"
+      "id": 337,
+      "nome": "Dragon Claw"
      },
      {
       "id": 17,
       "nome": "Wing Attack"
      },
      {
-      "id": 9,
-      "nome": "ThunderPunch"
+      "id": 89,
+      "nome": "Earthquake"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Dragon Claw",
-      "ganho_pct": 22.1
+      "ganho_pct": 13.4
+     },
+     {
+      "tm": "Flamethrower",
+      "ganho_pct": 5
      },
      {
       "tm": "ThunderPunch",
-      "ganho_pct": 14.5
-     },
-     {
-      "tm": "Fire Punch",
-      "ganho_pct": 10.4
+      "ganho_pct": 4.4
      }
     ]
    },
@@ -3885,10 +4165,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Adamant",
-     "sobe": "atk",
-     "desce": "spa",
-     "ganho_pct": 3.6
+     "melhor": "Naive",
+     "sobe": "spe",
+     "desce": "spd",
+     "ganho_pct": 1.1
     },
     "pvp": {
      "melhor": "Adamant",
@@ -3897,7 +4177,16 @@
      "ganho_pct": 9.8
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Aerial Ace",
+     "Dragon Claw",
+     "Wing Attack"
+    ],
+    "ganho_estimado_pct": -8.2,
+    "acoes_gastas_pct": 29
+   },
    "fonte_dos_golpes": {
     "Fire Punch": "TM (dojo)",
     "Ice Punch": "TM (dojo)",
@@ -3913,6 +4202,7 @@
     "Strength": "HM (loja)",
     "Thunderbolt": "TM (tmbox)",
     "Earthquake": "TM (tmbox)",
+    "Agility": "relembrar Nv 36",
     "Waterfall": "HM (loja)",
     "Outrage": "relembrar Nv 50",
     "Iron Tail": "TM (tmbox)",
@@ -3949,7 +4239,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 78,
-   "nota_pvp_0a100": 65,
+   "nota_pvp_0a100": 63,
    "nota_tanque_0a100": 34,
    "farm": {
     "cacas_de_referencia": [
@@ -3986,15 +4276,11 @@
       "nome": "Ember"
      },
      {
-      "id": 163,
-      "nome": "Slash"
+      "id": 82,
+      "nome": "Dragon Rage"
      }
     ],
     "com_tm": [
-     {
-      "id": 7,
-      "nome": "Fire Punch"
-     },
      {
       "id": 53,
       "nome": "Flamethrower"
@@ -4004,6 +4290,10 @@
       "nome": "Wing Attack"
      },
      {
+      "id": 7,
+      "nome": "Fire Punch"
+     },
+     {
       "id": 126,
       "nome": "Fire Blast"
      }
@@ -4011,27 +4301,27 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Fire Punch",
-      "ganho_pct": 34.5
+      "ganho_pct": 23.6
+     },
+     {
+      "tm": "Earthquake",
+      "ganho_pct": 15
      },
      {
       "tm": "Fire Blast",
-      "ganho_pct": 16.2
-     },
-     {
-      "tm": "Dragon Claw",
-      "ganho_pct": 15.3
+      "ganho_pct": 11.9
      }
     ]
    },
    "pvp": {
     "sem_tm": [
      {
-      "id": 17,
-      "nome": "Wing Attack"
-     },
-     {
       "id": 52,
       "nome": "Ember"
+     },
+     {
+      "id": 17,
+      "nome": "Wing Attack"
      },
      {
       "id": 53,
@@ -4063,15 +4353,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Fire Punch",
-      "ganho_pct": 10.6
+      "ganho_pct": 11.7
      },
      {
       "tm": "Aerial Ace",
-      "ganho_pct": 9.7
+      "ganho_pct": 8.5
      },
      {
       "tm": "Dragon Claw",
-      "ganho_pct": 5
+      "ganho_pct": 4
      }
     ],
     "contra_tipo": [
@@ -4239,10 +4529,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Lax",
-     "sobe": "def",
-     "desce": "spd",
-     "ganho_pct": 2.8
+     "melhor": "Quiet",
+     "sobe": "spa",
+     "desce": "spe",
+     "ganho_pct": 3.4
     },
     "pvp": {
      "melhor": "Lonely",
@@ -4260,6 +4550,7 @@
     "Ember": "relembrar Nv 1",
     "Flamethrower": "relembrar Nv 31",
     "Strength": "HM (loja)",
+    "Dragon Rage": "relembrar Nv 43",
     "Earthquake": "TM (tmbox)",
     "Fire Blast": "TM (tmbox)",
     "Slash": "relembrar Nv 37",
@@ -4295,7 +4586,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 59,
-   "nota_pvp_0a100": 80,
+   "nota_pvp_0a100": 78,
    "nota_tanque_0a100": 19,
    "farm": {
     "cacas_de_referencia": [
@@ -4588,7 +4879,7 @@
      "Psybeam",
      "Psychic"
     ],
-    "ganho_estimado_pct": 3.4,
+    "ganho_estimado_pct": 37.9,
     "acoes_gastas_pct": 16
    },
    "fonte_dos_golpes": {
@@ -4630,7 +4921,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 64,
-   "nota_pvp_0a100": 76,
+   "nota_pvp_0a100": 73,
    "nota_tanque_0a100": 46,
    "farm": {
     "cacas_de_referencia": [
@@ -4920,10 +5211,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Timid",
-     "sobe": "spe",
+     "melhor": "Modest",
+     "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 5.5
+     "ganho_pct": 13.6
     },
     "pvp": {
      "melhor": "Lonely",
@@ -4939,7 +5230,7 @@
      "Waterfall",
      "Earthquake"
     ],
-    "ganho_estimado_pct": 9.8,
+    "ganho_estimado_pct": 82.8,
     "acoes_gastas_pct": 19
    },
    "fonte_dos_golpes": {
@@ -4985,8 +5276,8 @@
     "Hitmonchan"
    ],
    "lendario": false,
-   "nota_farm_0a100": 49,
-   "nota_pvp_0a100": 68,
+   "nota_farm_0a100": 30,
+   "nota_pvp_0a100": 100,
    "nota_tanque_0a100": 26,
    "farm": {
     "cacas_de_referencia": [
@@ -5011,6 +5302,10 @@
     ],
     "sem_tm": [
      {
+      "id": 228,
+      "nome": "Pursuit"
+     },
+     {
       "id": 9,
       "nome": "ThunderPunch"
      },
@@ -5019,16 +5314,16 @@
       "nome": "Ice Punch"
      },
      {
-      "id": 7,
-      "nome": "Fire Punch"
-     },
-     {
-      "id": 327,
-      "nome": "Sky Uppercut"
+      "id": 183,
+      "nome": "Mach Punch"
      }
     ],
     "com_tm": [
      {
+      "id": 228,
+      "nome": "Pursuit"
+     },
+     {
       "id": 9,
       "nome": "ThunderPunch"
      },
@@ -5037,23 +5332,18 @@
       "nome": "Ice Punch"
      },
      {
-      "id": 7,
-      "nome": "Fire Punch"
-     },
-     {
-      "id": 89,
-      "nome": "Earthquake"
+      "id": 183,
+      "nome": "Mach Punch"
      }
     ],
-    "tm_que_mais_ajuda": [
-     {
-      "tm": "Brick Break",
-      "ganho_pct": 0.7
-     }
-    ]
+    "tm_que_mais_ajuda": []
    },
    "pvp": {
     "sem_tm": [
+     {
+      "id": 183,
+      "nome": "Mach Punch"
+     },
      {
       "id": 327,
       "nome": "Sky Uppercut"
@@ -5065,13 +5355,13 @@
      {
       "id": 8,
       "nome": "Ice Punch"
-     },
-     {
-      "id": 9,
-      "nome": "ThunderPunch"
      }
     ],
     "com_tm": [
+     {
+      "id": 183,
+      "nome": "Mach Punch"
+     },
      {
       "id": 327,
       "nome": "Sky Uppercut"
@@ -5083,20 +5373,12 @@
      {
       "id": 279,
       "nome": "Revenge"
-     },
-     {
-      "id": 89,
-      "nome": "Earthquake"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Brick Break",
-      "ganho_pct": 8.2
-     },
-     {
-      "tm": "Earthquake",
-      "ganho_pct": 5.5
+      "ganho_pct": 5.2
      }
     ],
     "contra_tipo": [
@@ -5267,7 +5549,7 @@
      "melhor": "Lax",
      "sobe": "def",
      "desce": "spd",
-     "ganho_pct": 4
+     "ganho_pct": 2.5
     },
     "pvp": {
      "melhor": "Adamant",
@@ -5276,7 +5558,16 @@
      "ganho_pct": 9.8
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Mach Punch",
+     "Sky Uppercut",
+     "Brick Break"
+    ],
+    "ganho_estimado_pct": -17.5,
+    "acoes_gastas_pct": 29
+   },
    "fonte_dos_golpes": {
     "Mega Punch": "relembrar Nv 38",
     "Fire Punch": "relembrar Nv 26",
@@ -5285,8 +5576,9 @@
     "Tackle": "relembrar Nv 1",
     "Strength": "HM (loja)",
     "Earthquake": "TM (tmbox)",
-    "Swift": "TM (minitmbox)",
+    "Agility": "relembrar Nv 7",
     "Mach Punch": "relembrar Nv 20",
+    "Mud-Slap": "TM (minitmbox)",
     "Pursuit": "relembrar Nv 13",
     "Rock Smash": "HM (loja)",
     "Revenge": "relembrar Nv 1",
@@ -5320,7 +5612,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 45,
-   "nota_pvp_0a100": 67,
+   "nota_pvp_0a100": 65,
    "nota_tanque_0a100": 42,
    "farm": {
     "cacas_de_referencia": [
@@ -5353,12 +5645,12 @@
       "nome": "Rock Blast"
      },
      {
-      "id": 222,
-      "nome": "Magnitude"
-     },
-     {
       "id": 89,
       "nome": "Earthquake"
+     },
+     {
+      "id": 33,
+      "nome": "Tackle"
      }
     ],
     "com_tm": [
@@ -5381,8 +5673,16 @@
     ],
     "tm_que_mais_ajuda": [
      {
+      "tm": "Flamethrower",
+      "ganho_pct": 6.1
+     },
+     {
       "tm": "Fire Blast",
-      "ganho_pct": 1
+      "ganho_pct": 2.6
+     },
+     {
+      "tm": "Fire Punch",
+      "ganho_pct": 0.6
      }
     ]
    },
@@ -5589,29 +5889,32 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Rash",
+     "melhor": "Quiet",
      "sobe": "spa",
-     "desce": "spd",
-     "ganho_pct": 3.7
+     "desce": "spe",
+     "ganho_pct": 5
     },
     "pvp": {
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 9.8
+     "ganho_pct": 9.7
     }
    },
    "buff_pvp": null,
    "fonte_dos_golpes": {
     "Fire Punch": "TM (dojo)",
+    "Tackle": "relembrar Nv 1",
     "Double-Edge": "relembrar Nv 46",
     "Flamethrower": "TM (tmbox)",
     "Strength": "HM (loja)",
     "Rock Throw": "relembrar Nv 1",
     "Earthquake": "relembrar Nv 36",
     "Fire Blast": "TM (tmbox)",
+    "Mud-Slap": "TM (minitmbox)",
     "Rollout": "relembrar Nv 26",
     "Magnitude": "relembrar Nv 16",
+    "Rock Smash": "HM (loja)",
     "Brick Break": "TM (tmbox)",
     "Rock Blast": "relembrar Nv 31"
    }
@@ -5642,7 +5945,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 98,
-   "nota_pvp_0a100": 74,
+   "nota_pvp_0a100": 72,
    "nota_tanque_0a100": 57,
    "farm": {
     "cacas_de_referencia": [
@@ -5704,7 +6007,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Pursuit",
-      "ganho_pct": 5.2
+      "ganho_pct": 6.8
      }
     ]
    },
@@ -5972,7 +6275,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 67,
-   "nota_pvp_0a100": 84,
+   "nota_pvp_0a100": 81,
    "nota_tanque_0a100": 39,
    "farm": {
     "cacas_de_referencia": [
@@ -6275,13 +6578,14 @@
     }
    },
    "buff_pvp": {
-    "golpe": "Dragon Dance",
+    "golpe": "Agility",
     "com": [
-     "Waterfall",
-     "Dive"
+     "Surf",
+     "Water Pulse",
+     "Waterfall"
     ],
-    "ganho_estimado_pct": -53.8,
-    "acoes_gastas_pct": 19
+    "ganho_estimado_pct": -21,
+    "acoes_gastas_pct": 28
    },
    "fonte_dos_golpes": {
     "Water Gun": "relembrar Nv 1",
@@ -6289,12 +6593,12 @@
     "Surf": "HM (loja)",
     "Ice Beam": "TM (tmbox)",
     "Blizzard": "TM (tmbox)",
+    "Agility": "relembrar Nv 36",
     "Waterfall": "HM (loja)",
     "Swift": "TM (minitmbox)",
     "Bubble": "relembrar Nv 1",
     "Twister": "relembrar Nv 29",
     "Dive": "HM (loja)",
-    "Dragon Dance": "relembrar Nv 50",
     "Water Pulse": "TM (tmbox)"
    }
   },
@@ -6324,7 +6628,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 62,
-   "nota_pvp_0a100": 92,
+   "nota_pvp_0a100": 89,
    "nota_tanque_0a100": 33,
    "farm": {
     "cacas_de_referencia": [
@@ -6607,7 +6911,7 @@
      "Shadow Ball",
      "Dazzling Gleam"
     ],
-    "ganho_estimado_pct": 11.1,
+    "ganho_estimado_pct": 48.1,
     "acoes_gastas_pct": 19
    },
    "fonte_dos_golpes": {
@@ -6651,8 +6955,8 @@
     "Metagross"
    ],
    "lendario": false,
-   "nota_farm_0a100": 82,
-   "nota_pvp_0a100": 69,
+   "nota_farm_0a100": 80,
+   "nota_pvp_0a100": 64,
    "nota_tanque_0a100": 48,
    "farm": {
     "cacas_de_referencia": [
@@ -6695,12 +6999,12 @@
     ],
     "com_tm": [
      {
-      "id": 309,
-      "nome": "Meteor Mash"
+      "id": 232,
+      "nome": "Metal Claw"
      },
      {
-      "id": 247,
-      "nome": "Shadow Ball"
+      "id": 309,
+      "nome": "Meteor Mash"
      },
      {
       "id": 8,
@@ -6714,15 +7018,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Ice Punch",
-      "ganho_pct": 9.5
+      "ganho_pct": 14
      },
      {
       "tm": "ThunderPunch",
-      "ganho_pct": 9.5
+      "ganho_pct": 14
      },
      {
       "tm": "Shadow Ball",
-      "ganho_pct": 8.3
+      "ganho_pct": 6.6
      }
     ]
    },
@@ -6733,12 +7037,12 @@
       "nome": "Metal Claw"
      },
      {
-      "id": 36,
-      "nome": "Take Down"
-     },
-     {
       "id": 309,
       "nome": "Meteor Mash"
+     },
+     {
+      "id": 36,
+      "nome": "Take Down"
      },
      {
       "id": 94,
@@ -6747,12 +7051,12 @@
     ],
     "com_tm": [
      {
-      "id": 309,
-      "nome": "Meteor Mash"
+      "id": 232,
+      "nome": "Metal Claw"
      },
      {
-      "id": 280,
-      "nome": "Brick Break"
+      "id": 309,
+      "nome": "Meteor Mash"
      },
      {
       "id": 8,
@@ -6766,7 +7070,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Earthquake",
-      "ganho_pct": 12.2
+      "ganho_pct": 12.1
      },
      {
       "tm": "Ice Punch",
@@ -6945,7 +7249,7 @@
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 7.5
+     "ganho_pct": 2.1
     },
     "pvp": {
      "melhor": "Adamant",
@@ -6954,7 +7258,16 @@
      "ganho_pct": 10
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Metal Claw",
+     "Meteor Mash",
+     "Ice Punch"
+    ],
+    "ganho_estimado_pct": -10.3,
+    "acoes_gastas_pct": 30
+   },
    "fonte_dos_golpes": {
     "Ice Punch": "TM (dojo)",
     "ThunderPunch": "TM (dojo)",
@@ -6963,6 +7276,7 @@
     "Strength": "HM (loja)",
     "Earthquake": "TM (tmbox)",
     "Psychic": "relembrar Nv 38",
+    "Agility": "relembrar Nv 56",
     "Sludge Bomb": "TM (tmbox)",
     "Pursuit": "relembrar Nv 32",
     "Metal Claw": "relembrar Nv 1",
@@ -6997,8 +7311,8 @@
     "Swampert"
    ],
    "lendario": false,
-   "nota_farm_0a100": 70,
-   "nota_pvp_0a100": 76,
+   "nota_farm_0a100": 72,
+   "nota_pvp_0a100": 74,
    "nota_tanque_0a100": 49,
    "farm": {
     "cacas_de_referencia": [
@@ -7053,8 +7367,8 @@
       "nome": "Ice Punch"
      },
      {
-      "id": 291,
-      "nome": "Dive"
+      "id": 330,
+      "nome": "Muddy Water"
      }
     ],
     "tm_que_mais_ajuda": [
@@ -7291,7 +7605,7 @@
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 11.9
+     "ganho_pct": 8.1
     },
     "pvp": {
      "melhor": "Lonely",
@@ -7314,7 +7628,6 @@
     "Waterfall": "HM (loja)",
     "Iron Tail": "TM (tmbox)",
     "Brick Break": "TM (tmbox)",
-    "Dive": "HM (loja)",
     "Muddy Water": "relembrar Nv 37",
     "Mud Shot": "relembrar Nv 16",
     "Water Pulse": "TM (tmbox)"
@@ -7346,7 +7659,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 89,
-   "nota_pvp_0a100": 89,
+   "nota_pvp_0a100": 86,
    "nota_tanque_0a100": 41,
    "farm": {
     "cacas_de_referencia": [
@@ -7677,7 +7990,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 72,
-   "nota_pvp_0a100": 81,
+   "nota_pvp_0a100": 79,
    "nota_tanque_0a100": 30,
    "farm": {
     "cacas_de_referencia": [
@@ -7702,6 +8015,10 @@
     ],
     "sem_tm": [
      {
+      "id": 53,
+      "nome": "Flamethrower"
+     },
+     {
       "id": 299,
       "nome": "Blaze Kick"
      },
@@ -7710,16 +8027,16 @@
       "nome": "Fire Punch"
      },
      {
-      "id": 53,
-      "nome": "Flamethrower"
-     },
-     {
-      "id": 327,
-      "nome": "Sky Uppercut"
+      "id": 163,
+      "nome": "Slash"
      }
     ],
     "com_tm": [
      {
+      "id": 53,
+      "nome": "Flamethrower"
+     },
+     {
       "id": 299,
       "nome": "Blaze Kick"
      },
@@ -7728,22 +8045,18 @@
       "nome": "Fire Punch"
      },
      {
-      "id": 53,
-      "nome": "Flamethrower"
-     },
-     {
-      "id": 327,
-      "nome": "Sky Uppercut"
+      "id": 280,
+      "nome": "Brick Break"
      }
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Overheat",
-      "ganho_pct": 4.1
+      "tm": "Fire Blast",
+      "ganho_pct": 3.8
      },
      {
-      "tm": "Fire Blast",
-      "ganho_pct": 2.9
+      "tm": "Strength",
+      "ganho_pct": 0.8
      }
     ]
    },
@@ -7762,8 +8075,8 @@
       "nome": "Blaze Kick"
      },
      {
-      "id": 7,
-      "nome": "Fire Punch"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -7787,10 +8100,6 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Brick Break",
-      "ganho_pct": 3.2
-     },
-     {
-      "tm": "Earthquake",
       "ganho_pct": 1.6
      }
     ],
@@ -7959,26 +8268,26 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Mild",
+     "melhor": "Modest",
      "sobe": "spa",
-     "desce": "def",
-     "ganho_pct": 2.5
+     "desce": "atk",
+     "ganho_pct": 5.7
     },
     "pvp": {
      "melhor": "Lonely",
      "sobe": "atk",
      "desce": "def",
-     "ganho_pct": 7.5
+     "ganho_pct": 7.2
     }
    },
    "buff_pvp": {
     "golpe": "Bulk Up",
     "com": [
-     "Double Kick",
      "Sky Uppercut",
-     "Brick Break"
+     "Brick Break",
+     "Blaze Kick"
     ],
-    "ganho_estimado_pct": 16.6,
+    "ganho_estimado_pct": 61.7,
     "acoes_gastas_pct": 19
    },
    "fonte_dos_golpes": {
@@ -7992,12 +8301,13 @@
     "Peck": "relembrar Nv 16",
     "Strength": "HM (loja)",
     "Earthquake": "TM (tmbox)",
+    "Quick Attack": "relembrar Nv 28",
     "Fire Blast": "TM (tmbox)",
+    "Swift": "TM (minitmbox)",
     "Slash": "relembrar Nv 34",
     "Rock Smash": "HM (loja)",
     "Brick Break": "TM (tmbox)",
     "Blaze Kick": "relembrar Nv 36",
-    "Overheat": "TM (tmbox)",
     "Sky Uppercut": "relembrar Nv 50",
     "Aerial Ace": "TM (tmbox)",
     "Bulk Up": "relembrar Nv 28"
@@ -8029,7 +8339,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 83,
-   "nota_pvp_0a100": 86,
+   "nota_pvp_0a100": 83,
    "nota_tanque_0a100": 22,
    "farm": {
     "cacas_de_referencia": [
@@ -8106,12 +8416,12 @@
       "nome": "Night Shade"
      },
      {
-      "id": 399,
-      "nome": "Dark Pulse"
-     },
-     {
       "id": 188,
       "nome": "Sludge Bomb"
+     },
+     {
+      "id": 399,
+      "nome": "Dark Pulse"
      }
     ],
     "com_tm": [
@@ -8124,26 +8434,26 @@
       "nome": "Thunderbolt"
      },
      {
-      "id": 87,
-      "nome": "Thunder"
-     },
-     {
       "id": 188,
       "nome": "Sludge Bomb"
+     },
+     {
+      "id": 87,
+      "nome": "Thunder"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 11.6
+      "ganho_pct": 11.1
      },
      {
       "tm": "Thunder",
-      "ganho_pct": 7.6
+      "ganho_pct": 6.4
      },
      {
       "tm": "Giga Drain",
-      "ganho_pct": 5.4
+      "ganho_pct": 5.2
      }
     ],
     "contra_tipo": [
@@ -8323,7 +8633,16 @@
      "ganho_pct": 9.9
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Curse",
+    "com": [
+     "Shadow Punch",
+     "Ice Punch",
+     "ThunderPunch"
+    ],
+    "ganho_estimado_pct": -31.5,
+    "acoes_gastas_pct": 8
+   },
    "fonte_dos_golpes": {
     "Fire Punch": "TM (dojo)",
     "Ice Punch": "TM (dojo)",
@@ -8333,6 +8652,7 @@
     "Psychic": "TM (tmbox)",
     "Night Shade": "relembrar Nv 21",
     "Lick": "relembrar Nv 1",
+    "Curse": "relembrar Nv 16",
     "Sludge Bomb": "relembrar Nv 33",
     "Giga Drain": "TM (tmbox)",
     "Shadow Ball": "relembrar Nv 36",
@@ -8367,7 +8687,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 56,
-   "nota_pvp_0a100": 66,
+   "nota_pvp_0a100": 63,
    "nota_tanque_0a100": 44,
    "farm": {
     "cacas_de_referencia": [
@@ -8400,8 +8720,8 @@
       "nome": "Surf"
      },
      {
-      "id": 130,
-      "nome": "Skull Bash"
+      "id": 55,
+      "nome": "Water Gun"
      },
      {
       "id": 56,
@@ -8414,12 +8734,12 @@
       "nome": "Bite"
      },
      {
-      "id": 127,
-      "nome": "Waterfall"
-     },
-     {
       "id": 57,
       "nome": "Surf"
+     },
+     {
+      "id": 127,
+      "nome": "Waterfall"
      },
      {
       "id": 89,
@@ -8429,15 +8749,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Earthquake",
-      "ganho_pct": 14.5
+      "ganho_pct": 5.5
      },
      {
       "tm": "Waterfall",
-      "ganho_pct": 12.5
+      "ganho_pct": 3.5
      },
      {
       "tm": "Ice Beam",
-      "ganho_pct": 10.1
+      "ganho_pct": 1.3
      }
     ]
    },
@@ -8485,7 +8805,7 @@
      },
      {
       "tm": "Water Pulse",
-      "ganho_pct": 9.5
+      "ganho_pct": 7.7
      },
      {
       "tm": "Earthquake",
@@ -8660,13 +8980,13 @@
      "melhor": "Brave",
      "sobe": "atk",
      "desce": "spe",
-     "ganho_pct": 4.5
+     "ganho_pct": 5.5
     },
     "pvp": {
-     "melhor": "Mild",
-     "sobe": "spa",
+     "melhor": "Lonely",
+     "sobe": "atk",
      "desce": "def",
-     "ganho_pct": 5.2
+     "ganho_pct": 4.6
     }
    },
    "buff_pvp": null,
@@ -8713,7 +9033,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 100,
-   "nota_pvp_0a100": 86,
+   "nota_pvp_0a100": 87,
    "nota_tanque_0a100": 27,
    "farm": {
     "cacas_de_referencia": [
@@ -8746,26 +9066,26 @@
       "nome": "Thunder"
      },
      {
-      "id": 44,
-      "nome": "Bite"
-     },
-     {
       "id": 435,
       "nome": "Discharge"
+     },
+     {
+      "id": 44,
+      "nome": "Bite"
      }
     ],
     "com_tm": [
      {
-      "id": 247,
-      "nome": "Shadow Ball"
+      "id": 85,
+      "nome": "Thunderbolt"
      },
      {
       "id": 87,
       "nome": "Thunder"
      },
      {
-      "id": 85,
-      "nome": "Thunderbolt"
+      "id": 247,
+      "nome": "Shadow Ball"
      },
      {
       "id": 435,
@@ -8775,11 +9095,11 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 19.2
+      "ganho_pct": 23.3
      },
      {
       "tm": "Shadow Ball",
-      "ganho_pct": 18.4
+      "ganho_pct": 15.9
      }
     ]
    },
@@ -8798,8 +9118,8 @@
       "nome": "Discharge"
      },
      {
-      "id": 36,
-      "nome": "Take Down"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -8816,18 +9136,14 @@
       "nome": "Thunder"
      },
      {
-      "id": 435,
-      "nome": "Discharge"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 28.4
-     },
-     {
-      "tm": "Shadow Ball",
-      "ganho_pct": 11.1
+      "ganho_pct": 7.7
      }
     ],
     "contra_tipo": [
@@ -8995,19 +9311,28 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Quiet",
-     "sobe": "spa",
-     "desce": "spe",
-     "ganho_pct": 8.1
-    },
-    "pvp": {
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 9.6
+     "ganho_pct": 3.8
+    },
+    "pvp": {
+     "melhor": "Mild",
+     "sobe": "spa",
+     "desce": "def",
+     "ganho_pct": 8.2
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "ThunderShock",
+     "Thunderbolt",
+     "Thunder"
+    ],
+    "ganho_estimado_pct": -21.5,
+    "acoes_gastas_pct": 23
+   },
    "fonte_dos_golpes": {
     "Double Kick": "relembrar Nv 30",
     "Take Down": "relembrar Nv 42",
@@ -9016,7 +9341,10 @@
     "ThunderShock": "relembrar Nv 16",
     "Thunderbolt": "TM (tmbox)",
     "Thunder": "relembrar Nv 52",
+    "Agility": "relembrar Nv 47",
+    "Quick Attack": "relembrar Nv 23",
     "Swift": "TM (minitmbox)",
+    "Mud-Slap": "TM (minitmbox)",
     "Iron Tail": "TM (tmbox)",
     "Shadow Ball": "TM (tmbox)",
     "Discharge": "relembrar Nv 40"
@@ -9046,7 +9374,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 66,
-   "nota_pvp_0a100": 79,
+   "nota_pvp_0a100": 77,
    "nota_tanque_0a100": 30,
    "farm": {
     "cacas_de_referencia": [
@@ -9348,7 +9676,16 @@
      "ganho_pct": 9.6
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Aerial Ace",
+     "Wing Attack",
+     "Dragon Claw"
+    ],
+    "ganho_estimado_pct": -15,
+    "acoes_gastas_pct": 23
+   },
    "fonte_dos_golpes": {
     "Wing Attack": "relembrar Nv 1",
     "Fly": "HM (loja)",
@@ -9358,6 +9695,7 @@
     "Hyper Beam": "relembrar Nv 50",
     "Strength": "HM (loja)",
     "Earthquake": "TM (tmbox)",
+    "Agility": "relembrar Nv 8",
     "Fire Blast": "TM (tmbox)",
     "Pursuit": "TM (minitmbox)",
     "Iron Tail": "TM (tmbox)",
@@ -9390,7 +9728,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 55,
-   "nota_pvp_0a100": 71,
+   "nota_pvp_0a100": 75,
    "nota_tanque_0a100": 27,
    "farm": {
     "cacas_de_referencia": [
@@ -9437,32 +9775,6 @@
       "nome": "Shadow Ball"
      },
      {
-      "id": 60,
-      "nome": "Psybeam"
-     },
-     {
-      "id": 94,
-      "nome": "Psychic"
-     },
-     {
-      "id": 129,
-      "nome": "Swift"
-     }
-    ],
-    "tm_que_mais_ajuda": [
-     {
-      "tm": "Shadow Ball",
-      "ganho_pct": 8.4
-     }
-    ]
-   },
-   "pvp": {
-    "sem_tm": [
-     {
-      "id": 60,
-      "nome": "Psybeam"
-     },
-     {
       "id": 94,
       "nome": "Psychic"
      },
@@ -9473,6 +9785,32 @@
      {
       "id": 129,
       "nome": "Swift"
+     }
+    ],
+    "tm_que_mais_ajuda": [
+     {
+      "tm": "Shadow Ball",
+      "ganho_pct": 15.6
+     }
+    ]
+   },
+   "pvp": {
+    "sem_tm": [
+     {
+      "id": 60,
+      "nome": "Psybeam"
+     },
+     {
+      "id": 44,
+      "nome": "Bite"
+     },
+     {
+      "id": 94,
+      "nome": "Psychic"
+     },
+     {
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -9489,14 +9827,14 @@
       "nome": "Psychic"
      },
      {
-      "id": 93,
-      "nome": "Confusion"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Shadow Ball",
-      "ganho_pct": 11.6
+      "ganho_pct": 12.2
      }
     ],
     "contra_tipo": [
@@ -9664,16 +10002,16 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Bold",
-     "sobe": "def",
+     "melhor": "Timid",
+     "sobe": "spe",
      "desce": "atk",
-     "ganho_pct": 1.1
+     "ganho_pct": 4.3
     },
     "pvp": {
-     "melhor": "Modest",
+     "melhor": "Mild",
      "sobe": "spa",
-     "desce": "atk",
-     "ganho_pct": 9.9
+     "desce": "def",
+     "ganho_pct": 8.2
     }
    },
    "buff_pvp": null,
@@ -9685,6 +10023,7 @@
     "Hyper Beam": "TM (tmbox)",
     "Confusion": "relembrar Nv 16",
     "Psychic": "relembrar Nv 47",
+    "Quick Attack": "relembrar Nv 23",
     "Swift": "relembrar Nv 30",
     "Mud-Slap": "TM (minitmbox)",
     "Iron Tail": "TM (tmbox)",
@@ -9715,7 +10054,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 65,
-   "nota_pvp_0a100": 84,
+   "nota_pvp_0a100": 81,
    "nota_tanque_0a100": 37,
    "farm": {
     "cacas_de_referencia": [
@@ -9752,8 +10091,8 @@
       "nome": "Brick Break"
      },
      {
-      "id": 36,
-      "nome": "Take Down"
+      "id": 31,
+      "nome": "Fury Attack"
      }
     ],
     "com_tm": [
@@ -9776,12 +10115,12 @@
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Strength",
-      "ganho_pct": 8.7
+      "tm": "Earthquake",
+      "ganho_pct": 17.2
      },
      {
-      "tm": "Earthquake",
-      "ganho_pct": 4.8
+      "tm": "Strength",
+      "ganho_pct": 8.4
      }
     ]
    },
@@ -10000,7 +10339,7 @@
      "melhor": "Bold",
      "sobe": "def",
      "desce": "atk",
-     "ganho_pct": 3.3
+     "ganho_pct": 4.6
     },
     "pvp": {
      "melhor": "Adamant",
@@ -10049,8 +10388,8 @@
     "Feraligatr"
    ],
    "lendario": false,
-   "nota_farm_0a100": 75,
-   "nota_pvp_0a100": 69,
+   "nota_farm_0a100": 67,
+   "nota_pvp_0a100": 67,
    "nota_tanque_0a100": 42,
    "farm": {
     "cacas_de_referencia": [
@@ -10079,8 +10418,8 @@
       "nome": "Bite"
      },
      {
-      "id": 163,
-      "nome": "Slash"
+      "id": 10,
+      "nome": "Scratch"
      },
      {
       "id": 55,
@@ -10101,26 +10440,26 @@
       "nome": "Waterfall"
      },
      {
-      "id": 8,
-      "nome": "Ice Punch"
-     },
-     {
       "id": 57,
       "nome": "Surf"
+     },
+     {
+      "id": 332,
+      "nome": "Aerial Ace"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Waterfall",
-      "ganho_pct": 39
+      "ganho_pct": 40.9
      },
      {
       "tm": "Ice Punch",
-      "ganho_pct": 32
+      "ganho_pct": 35.1
      },
      {
-      "tm": "Dragon Claw",
-      "ganho_pct": 25.9
+      "tm": "Surf",
+      "ganho_pct": 26.1
      }
     ]
    },
@@ -10340,10 +10679,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Modest",
+     "melhor": "Quiet",
      "sobe": "spa",
-     "desce": "atk",
-     "ganho_pct": 4.2
+     "desce": "spe",
+     "ganho_pct": 11.4
     },
     "pvp": {
      "melhor": "Lonely",
@@ -10397,7 +10736,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 96,
-   "nota_pvp_0a100": 75,
+   "nota_pvp_0a100": 72,
    "nota_tanque_0a100": 40,
    "farm": {
     "cacas_de_referencia": [
@@ -10459,7 +10798,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 16.8
+      "ganho_pct": 14.1
      }
     ]
    },
@@ -10674,7 +11013,7 @@
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 5.5
+     "ganho_pct": 7.9
     },
     "pvp": {
      "melhor": "Modest",
@@ -10723,8 +11062,8 @@
     "Scizor"
    ],
    "lendario": false,
-   "nota_farm_0a100": 51,
-   "nota_pvp_0a100": 47,
+   "nota_farm_0a100": 40,
+   "nota_pvp_0a100": 69,
    "nota_tanque_0a100": 34,
    "farm": {
     "cacas_de_referencia": [
@@ -10757,12 +11096,12 @@
       "nome": "Pursuit"
      },
      {
-      "id": 17,
-      "nome": "Wing Attack"
+      "id": 206,
+      "nome": "False Swipe"
      },
      {
-      "id": 163,
-      "nome": "Slash"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -10775,20 +11114,15 @@
       "nome": "Pursuit"
      },
      {
-      "id": 332,
-      "nome": "Aerial Ace"
+      "id": 206,
+      "nome": "False Swipe"
      },
      {
-      "id": 70,
-      "nome": "Strength"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
-    "tm_que_mais_ajuda": [
-     {
-      "tm": "Strength",
-      "ganho_pct": 1.6
-     }
-    ]
+    "tm_que_mais_ajuda": []
    },
    "pvp": {
     "sem_tm": [
@@ -10805,22 +11139,22 @@
       "nome": "Wing Attack"
      },
      {
-      "id": 228,
-      "nome": "Pursuit"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
+     {
+      "id": 232,
+      "nome": "Metal Claw"
+     },
      {
       "id": 332,
       "nome": "Aerial Ace"
      },
      {
-      "id": 163,
-      "nome": "Slash"
-     },
-     {
-      "id": 17,
-      "nome": "Wing Attack"
+      "id": 98,
+      "nome": "Quick Attack"
      },
      {
       "id": 70,
@@ -10830,11 +11164,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Strength",
-      "ganho_pct": 12.4
-     },
-     {
-      "tm": "Aerial Ace",
-      "ganho_pct": 10.4
+      "ganho_pct": 2.3
      }
     ],
     "contra_tipo": [
@@ -11002,26 +11332,26 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Bold",
-     "sobe": "def",
-     "desce": "atk",
-     "ganho_pct": 1.1
+     "melhor": "Jolly",
+     "sobe": "spe",
+     "desce": "spa",
+     "ganho_pct": 1.2
     },
     "pvp": {
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 9.8
+     "ganho_pct": 9.9
     }
    },
    "buff_pvp": {
     "golpe": "Swords Dance",
     "com": [
-     "Aerial Ace",
-     "Wing Attack",
+     "Metal Claw",
+     "Quick Attack",
      "Strength"
     ],
-    "ganho_estimado_pct": 38.4,
+    "ganho_estimado_pct": 41,
     "acoes_gastas_pct": 31
    },
    "fonte_dos_golpes": {
@@ -11065,7 +11395,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 81,
-   "nota_pvp_0a100": 70,
+   "nota_pvp_0a100": 68,
    "nota_tanque_0a100": 49,
    "farm": {
     "cacas_de_referencia": [
@@ -11418,7 +11748,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 57,
-   "nota_pvp_0a100": 65,
+   "nota_pvp_0a100": 63,
    "nota_tanque_0a100": 27,
    "farm": {
     "cacas_de_referencia": [
@@ -11480,7 +11810,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Fire Blast",
-      "ganho_pct": 3
+      "ganho_pct": 1.7
      }
     ]
    },
@@ -11521,12 +11851,7 @@
       "nome": "Eruption"
      }
     ],
-    "tm_que_mais_ajuda": [
-     {
-      "tm": "Fire Blast",
-      "ganho_pct": 0.6
-     }
-    ],
+    "tm_que_mais_ajuda": [],
     "contra_tipo": [
      {
       "tipo": "normal",
@@ -11692,16 +12017,16 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Quiet",
+     "melhor": "Modest",
      "sobe": "spa",
-     "desce": "spe",
-     "ganho_pct": 14.7
+     "desce": "atk",
+     "ganho_pct": 9
     },
     "pvp": {
      "melhor": "Lonely",
      "sobe": "atk",
      "desce": "def",
-     "ganho_pct": 5.5
+     "ganho_pct": 5.4
     }
    },
    "buff_pvp": null,
@@ -11714,7 +12039,6 @@
     "Hyper Beam": "TM (tmbox)",
     "Strength": "HM (loja)",
     "Earthquake": "relembrar Nv 35",
-    "Fissure": "relembrar Nv 55",
     "Fire Blast": "TM (tmbox)",
     "Rock Slide": "relembrar Nv 33",
     "Mud-Slap": "TM (minitmbox)",
@@ -11747,7 +12071,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 55,
-   "nota_pvp_0a100": 78,
+   "nota_pvp_0a100": 75,
    "nota_tanque_0a100": 52,
    "farm": {
     "cacas_de_referencia": [
@@ -12090,7 +12414,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 64,
-   "nota_pvp_0a100": 56,
+   "nota_pvp_0a100": 79,
    "nota_tanque_0a100": 21,
    "farm": {
     "cacas_de_referencia": [
@@ -12123,12 +12447,12 @@
       "nome": "Slash"
      },
      {
-      "id": 248,
-      "nome": "Future Sight"
+      "id": 10,
+      "nome": "Scratch"
      },
      {
-      "id": 13,
-      "nome": "Razor Wind"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -12141,8 +12465,8 @@
       "nome": "Shadow Ball"
      },
      {
-      "id": 85,
-      "nome": "Thunderbolt"
+      "id": 231,
+      "nome": "Iron Tail"
      },
      {
       "id": 87,
@@ -12151,16 +12475,16 @@
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Thunder",
-      "ganho_pct": 26.6
+      "tm": "Shadow Ball",
+      "ganho_pct": 9.4
      },
      {
-      "tm": "Shadow Ball",
-      "ganho_pct": 21.9
+      "tm": "Thunder",
+      "ganho_pct": 8.1
      },
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 11.3
+      "ganho_pct": 5.1
      }
     ]
    },
@@ -12171,8 +12495,8 @@
       "nome": "Bite"
      },
      {
-      "id": 163,
-      "nome": "Slash"
+      "id": 98,
+      "nome": "Quick Attack"
      },
      {
       "id": 13,
@@ -12189,8 +12513,8 @@
       "nome": "Bite"
      },
      {
-      "id": 332,
-      "nome": "Aerial Ace"
+      "id": 98,
+      "nome": "Quick Attack"
      },
      {
       "id": 231,
@@ -12204,15 +12528,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Strength",
-      "ganho_pct": 8.9
+      "ganho_pct": 4.3
      },
      {
       "tm": "Iron Tail",
-      "ganho_pct": 7.8
+      "ganho_pct": 3.4
      },
      {
       "tm": "Aerial Ace",
-      "ganho_pct": 7
+      "ganho_pct": 2.8
      }
     ],
     "contra_tipo": [
@@ -12380,10 +12704,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Modest",
+     "melhor": "Mild",
      "sobe": "spa",
-     "desce": "atk",
-     "ganho_pct": 11.4
+     "desce": "def",
+     "ganho_pct": 1.1
     },
     "pvp": {
      "melhor": "Adamant",
@@ -12396,10 +12720,10 @@
     "golpe": "Swords Dance",
     "com": [
      "Bite",
-     "Iron Tail",
+     "Quick Attack",
      "Strength"
     ],
-    "ganho_estimado_pct": 46.2,
+    "ganho_estimado_pct": 50.1,
     "acoes_gastas_pct": 30
    },
    "fonte_dos_golpes": {
@@ -12450,7 +12774,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 57,
-   "nota_pvp_0a100": 73,
+   "nota_pvp_0a100": 71,
    "nota_tanque_0a100": 54,
    "farm": {
     "cacas_de_referencia": [
@@ -12743,7 +13067,7 @@
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 4.1
+     "ganho_pct": 3.8
     },
     "pvp": {
      "melhor": "Mild",
@@ -12795,7 +13119,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 84,
-   "nota_pvp_0a100": 100,
+   "nota_pvp_0a100": 98,
    "nota_tanque_0a100": 28,
    "farm": {
     "cacas_de_referencia": [
@@ -12857,15 +13181,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "SolarBeam",
-      "ganho_pct": 4.6
-     },
-     {
-      "tm": "ThunderPunch",
-      "ganho_pct": 4.7
+      "ganho_pct": 2.7
      },
      {
       "tm": "Earthquake",
-      "ganho_pct": 0.9
+      "ganho_pct": 1.4
+     },
+     {
+      "tm": "ThunderPunch",
+      "ganho_pct": 1.1
      }
     ]
    },
@@ -12884,8 +13208,8 @@
       "nome": "Giga Drain"
      },
      {
-      "id": 72,
-      "nome": "Mega Drain"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -12902,18 +13226,14 @@
       "nome": "SolarBeam"
      },
      {
-      "id": 202,
-      "nome": "Giga Drain"
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "SolarBeam",
-      "ganho_pct": 11.4
-     },
-     {
-      "tm": "ThunderPunch",
-      "ganho_pct": 1
+      "ganho_pct": 6.1
      }
     ],
     "contra_tipo": [
@@ -13084,24 +13404,34 @@
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 8.9
+     "ganho_pct": 8.2
     },
     "pvp": {
-     "melhor": "Mild",
-     "sobe": "spa",
+     "melhor": "Lonely",
+     "sobe": "atk",
      "desce": "def",
-     "ganho_pct": 6.6
+     "ganho_pct": 4.8
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Leaf Blade",
+     "Energy Ball",
+     "SolarBeam"
+    ],
+    "ganho_estimado_pct": -21.9,
+    "acoes_gastas_pct": 24
+   },
    "fonte_dos_golpes": {
     "Pound": "relembrar Nv 1",
     "ThunderPunch": "TM (dojo)",
     "Slam": "relembrar Nv 36",
     "Strength": "HM (loja)",
-    "Mega Drain": "relembrar Nv 26",
     "SolarBeam": "TM (tmbox)",
     "Earthquake": "TM (tmbox)",
+    "Agility": "relembrar Nv 31",
+    "Quick Attack": "relembrar Nv 1",
     "Giga Drain": "relembrar Nv 46",
     "False Swipe": "relembrar Nv 53",
     "Pursuit": "relembrar Nv 16",
@@ -13138,7 +13468,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 69,
-   "nota_pvp_0a100": 71,
+   "nota_pvp_0a100": 67,
    "nota_tanque_0a100": 40,
    "farm": {
     "cacas_de_referencia": [
@@ -13200,7 +13530,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Brick Break",
-      "ganho_pct": 10.8
+      "ganho_pct": 11.4
      }
     ]
    },
@@ -13233,12 +13563,12 @@
       "nome": "Brick Break"
      },
      {
-      "id": 233,
-      "nome": "Vital Throw"
+      "id": 67,
+      "nome": "Low Kick"
      },
      {
-      "id": 89,
-      "nome": "Earthquake"
+      "id": 233,
+      "nome": "Vital Throw"
      }
     ],
     "tm_que_mais_ajuda": [
@@ -13419,7 +13749,7 @@
      "melhor": "Quiet",
      "sobe": "spa",
      "desce": "spe",
-     "ganho_pct": 0.4
+     "ganho_pct": 0.8
     },
     "pvp": {
      "melhor": "Adamant",
@@ -13472,7 +13802,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 78,
-   "nota_pvp_0a100": 86,
+   "nota_pvp_0a100": 81,
    "nota_tanque_0a100": 40,
    "farm": {
     "cacas_de_referencia": [
@@ -13523,12 +13853,12 @@
       "nome": "Energy Ball"
      },
      {
-      "id": 202,
-      "nome": "Giga Drain"
-     },
-     {
       "id": 76,
       "nome": "SolarBeam"
+     },
+     {
+      "id": 202,
+      "nome": "Giga Drain"
      }
     ],
     "tm_que_mais_ajuda": []
@@ -13548,8 +13878,8 @@
       "nome": "SolarBeam"
      },
      {
-      "id": 402,
-      "nome": "Seed Bomb"
+      "id": 188,
+      "nome": "Sludge Bomb"
      }
     ],
     "com_tm": [
@@ -13566,16 +13896,11 @@
       "nome": "SolarBeam"
      },
      {
-      "id": 202,
-      "nome": "Giga Drain"
+      "id": 188,
+      "nome": "Sludge Bomb"
      }
     ],
-    "tm_que_mais_ajuda": [
-     {
-      "tm": "Giga Drain",
-      "ganho_pct": 2.5
-     }
-    ],
+    "tm_que_mais_ajuda": [],
     "contra_tipo": [
      {
       "tipo": "normal",
@@ -13750,20 +14075,31 @@
      "melhor": "Mild",
      "sobe": "spa",
      "desce": "def",
-     "ganho_pct": 7.3
+     "ganho_pct": 7.1
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Growth",
+    "com": [
+     "Energy Ball",
+     "Power Whip",
+     "SolarBeam"
+    ],
+    "ganho_estimado_pct": 2.2,
+    "acoes_gastas_pct": 38
+   },
    "fonte_dos_golpes": {
     "Cut": "HM (loja)",
     "Vine Whip": "relembrar Nv 1",
     "Tackle": "relembrar Nv 1",
     "Hyper Beam": "TM (tmbox)",
     "Strength": "HM (loja)",
+    "Growth": "relembrar Nv 32",
     "Razor Leaf": "relembrar Nv 20",
     "SolarBeam": "relembrar Nv 46",
     "Earthquake": "TM (tmbox)",
     "Sludge Bomb": "relembrar Nv 34",
+    "Mud-Slap": "TM (minitmbox)",
     "Giga Drain": "TM (tmbox)",
     "Seed Bomb": "relembrar Nv 18",
     "Energy Ball": "relembrar Nv 40",
@@ -13793,8 +14129,8 @@
     "Snorlax"
    ],
    "lendario": false,
-   "nota_farm_0a100": 56,
-   "nota_pvp_0a100": 49,
+   "nota_farm_0a100": 51,
+   "nota_pvp_0a100": 47,
    "nota_tanque_0a100": 76,
    "farm": {
     "cacas_de_referencia": [
@@ -13849,22 +14185,14 @@
       "nome": "Headbutt"
      },
      {
-      "id": 9,
-      "nome": "ThunderPunch"
+      "id": 343,
+      "nome": "Covet"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Strength",
-      "ganho_pct": 25.6
-     },
-     {
-      "tm": "ThunderPunch",
-      "ganho_pct": 17.7
-     },
-     {
-      "tm": "Fire Punch",
-      "ganho_pct": 10.5
+      "ganho_pct": 7.4
      }
     ]
    },
@@ -14084,10 +14412,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Rash",
-     "sobe": "spa",
+     "melhor": "Naive",
+     "sobe": "spe",
      "desce": "spd",
-     "ganho_pct": 0.9
+     "ganho_pct": 0.5
     },
     "pvp": {
      "melhor": "Adamant",
@@ -14096,7 +14424,16 @@
      "ganho_pct": 9.7
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Belly Drum",
+    "com": [
+     "Body Slam",
+     "Strength",
+     "Headbutt"
+    ],
+    "ganho_estimado_pct": 87.2,
+    "acoes_gastas_pct": 6
+   },
    "fonte_dos_golpes": {
     "Fire Punch": "TM (dojo)",
     "Ice Punch": "TM (dojo)",
@@ -14113,6 +14450,7 @@
     "Thunderbolt": "TM (tmbox)",
     "Earthquake": "TM (tmbox)",
     "Psychic": "TM (tmbox)",
+    "Belly Drum": "relembrar Nv 15",
     "Shadow Ball": "TM (tmbox)",
     "Brick Break": "TM (tmbox)",
     "Covet": "relembrar Nv 42",
@@ -14142,8 +14480,8 @@
     "Arcanine"
    ],
    "lendario": false,
-   "nota_farm_0a100": 70,
-   "nota_pvp_0a100": 64,
+   "nota_farm_0a100": 63,
+   "nota_pvp_0a100": 61,
    "nota_tanque_0a100": 39,
    "farm": {
     "cacas_de_referencia": [
@@ -14172,12 +14510,12 @@
       "nome": "Bite"
      },
      {
-      "id": 583,
-      "nome": "Play Rough"
-     },
-     {
       "id": 53,
       "nome": "Flamethrower"
+     },
+     {
+      "id": 583,
+      "nome": "Play Rough"
      },
      {
       "id": 245,
@@ -14190,12 +14528,12 @@
       "nome": "Bite"
      },
      {
-      "id": 231,
-      "nome": "Iron Tail"
-     },
-     {
       "id": 583,
       "nome": "Play Rough"
+     },
+     {
+      "id": 332,
+      "nome": "Aerial Ace"
      },
      {
       "id": 315,
@@ -14204,16 +14542,8 @@
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Overheat",
-      "ganho_pct": 11.1
-     },
-     {
       "tm": "Fire Blast",
-      "ganho_pct": 8.8
-     },
-     {
-      "tm": "Iron Tail",
-      "ganho_pct": 0.8
+      "ganho_pct": 8.7
      }
     ]
    },
@@ -14242,12 +14572,12 @@
       "nome": "Flame Wheel"
      },
      {
-      "id": 36,
-      "nome": "Take Down"
-     },
-     {
       "id": 53,
       "nome": "Flamethrower"
+     },
+     {
+      "id": 70,
+      "nome": "Strength"
      },
      {
       "id": 583,
@@ -14257,7 +14587,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Fire Blast",
-      "ganho_pct": 6
+      "ganho_pct": 3.6
      }
     ],
     "contra_tipo": [
@@ -14425,10 +14755,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Quiet",
-     "sobe": "spa",
-     "desce": "spe",
-     "ganho_pct": 0.5
+     "melhor": "Adamant",
+     "sobe": "atk",
+     "desce": "spa",
+     "ganho_pct": 1.3
     },
     "pvp": {
      "melhor": "Lonely",
@@ -14437,14 +14767,26 @@
      "ganho_pct": 6.6
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Flame Wheel",
+     "Take Down",
+     "Flamethrower"
+    ],
+    "ganho_estimado_pct": -10.7,
+    "acoes_gastas_pct": 27
+   },
    "fonte_dos_golpes": {
     "Take Down": "relembrar Nv 25",
     "Bite": "relembrar Nv 1",
     "Ember": "relembrar Nv 1",
     "Flamethrower": "relembrar Nv 49",
+    "Hyper Beam": "TM (tmbox)",
     "Strength": "HM (loja)",
+    "Agility": "relembrar Nv 43",
     "Fire Blast": "TM (tmbox)",
+    "Swift": "TM (minitmbox)",
     "Flame Wheel": "relembrar Nv 31",
     "Iron Tail": "TM (tmbox)",
     "ExtremeSpeed": "relembrar Nv 49",
@@ -14478,7 +14820,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 69,
-   "nota_pvp_0a100": 90,
+   "nota_pvp_0a100": 87,
    "nota_tanque_0a100": 28,
    "farm": {
     "cacas_de_referencia": [
@@ -14540,15 +14882,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Surf",
-      "ganho_pct": 37.4
+      "ganho_pct": 43.3
      },
      {
       "tm": "Psychic",
-      "ganho_pct": 26.4
+      "ganho_pct": 31.8
      },
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 22.3
+      "ganho_pct": 27.6
      }
     ]
    },
@@ -14768,10 +15110,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Sassy",
+     "melhor": "Gentle",
      "sobe": "spd",
-     "desce": "spe",
-     "ganho_pct": 3.7
+     "desce": "def",
+     "ganho_pct": 2.3
     },
     "pvp": {
      "melhor": "Modest",
@@ -14821,8 +15163,8 @@
     "Dewgong"
    ],
    "lendario": false,
-   "nota_farm_0a100": 43,
-   "nota_pvp_0a100": 61,
+   "nota_farm_0a100": 48,
+   "nota_pvp_0a100": 59,
    "nota_tanque_0a100": 43,
    "farm": {
     "cacas_de_referencia": [
@@ -14869,22 +15211,22 @@
       "nome": "Aurora Beam"
      },
      {
+      "id": 57,
+      "nome": "Surf"
+     },
+     {
       "id": 127,
       "nome": "Waterfall"
      },
      {
       "id": 58,
       "nome": "Ice Beam"
-     },
-     {
-      "id": 59,
-      "nome": "Blizzard"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "Waterfall",
-      "ganho_pct": 16.7
+      "ganho_pct": 13.2
      },
      {
       "tm": "Surf",
@@ -15112,10 +15454,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Quiet",
+     "melhor": "Modest",
      "sobe": "spa",
-     "desce": "spe",
-     "ganho_pct": 1.8
+     "desce": "atk",
+     "ganho_pct": 2.3
     },
     "pvp": {
      "melhor": "Mild",
@@ -15164,7 +15506,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 37,
-   "nota_pvp_0a100": 71,
+   "nota_pvp_0a100": 62,
    "nota_tanque_0a100": 47,
    "farm": {
     "cacas_de_referencia": [
@@ -15233,10 +15575,6 @@
    "pvp": {
     "sem_tm": [
      {
-      "id": 36,
-      "nome": "Take Down"
-     },
-     {
       "id": 350,
       "nome": "Rock Blast"
      },
@@ -15247,6 +15585,10 @@
      {
       "id": 224,
       "nome": "Megahorn"
+     },
+     {
+      "id": 32,
+      "nome": "Horn Drill"
      }
     ],
     "com_tm": [
@@ -15263,18 +15605,14 @@
       "nome": "ThunderPunch"
      },
      {
-      "id": 224,
-      "nome": "Megahorn"
+      "id": 7,
+      "nome": "Fire Punch"
      }
     ],
     "tm_que_mais_ajuda": [
      {
       "tm": "ThunderPunch",
-      "ganho_pct": 2.5
-     },
-     {
-      "tm": "Brick Break",
-      "ganho_pct": 0.9
+      "ganho_pct": 1.1
      }
     ],
     "contra_tipo": [
@@ -15472,6 +15810,7 @@
     "Earthquake": "relembrar Nv 52",
     "Megahorn": "relembrar Nv 57",
     "Iron Tail": "TM (tmbox)",
+    "Rock Smash": "HM (loja)",
     "Brick Break": "TM (tmbox)",
     "Rock Blast": "relembrar Nv 29"
    }
@@ -15500,8 +15839,8 @@
     "Houndoom"
    ],
    "lendario": false,
-   "nota_farm_0a100": 79,
-   "nota_pvp_0a100": 70,
+   "nota_farm_0a100": 70,
+   "nota_pvp_0a100": 68,
    "nota_tanque_0a100": 26,
    "farm": {
     "cacas_de_referencia": [
@@ -15538,15 +15877,11 @@
       "nome": "Crunch"
      },
      {
-      "id": 53,
-      "nome": "Flamethrower"
+      "id": 52,
+      "nome": "Ember"
      }
     ],
     "com_tm": [
-     {
-      "id": 44,
-      "nome": "Bite"
-     },
      {
       "id": 185,
       "nome": "Faint Attack"
@@ -15558,20 +15893,16 @@
      {
       "id": 247,
       "nome": "Shadow Ball"
+     },
+     {
+      "id": 228,
+      "nome": "Pursuit"
      }
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Shadow Ball",
-      "ganho_pct": 13.6
-     },
-     {
       "tm": "Overheat",
-      "ganho_pct": 13.6
-     },
-     {
-      "tm": "Fire Blast",
-      "ganho_pct": 12.5
+      "ganho_pct": 2.1
      }
     ]
    },
@@ -15596,10 +15927,6 @@
     ],
     "com_tm": [
      {
-      "id": 44,
-      "nome": "Bite"
-     },
-     {
       "id": 242,
       "nome": "Crunch"
      },
@@ -15610,16 +15937,20 @@
      {
       "id": 76,
       "nome": "SolarBeam"
+     },
+     {
+      "id": 188,
+      "nome": "Sludge Bomb"
      }
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Fire Blast",
-      "ganho_pct": 8.1
+      "tm": "Sludge Bomb",
+      "ganho_pct": 4.2
      },
      {
       "tm": "SolarBeam",
-      "ganho_pct": 3.5
+      "ganho_pct": 3.4
      }
     ],
     "contra_tipo": [
@@ -15787,19 +16118,28 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Quiet",
+     "melhor": "Modest",
      "sobe": "spa",
-     "desce": "spe",
-     "ganho_pct": 2.7
+     "desce": "atk",
+     "ganho_pct": 2.4
     },
     "pvp": {
      "melhor": "Mild",
      "sobe": "spa",
      "desce": "def",
-     "ganho_pct": 5.2
+     "ganho_pct": 6.4
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Howl",
+    "com": [
+     "Bite",
+     "Faint Attack",
+     "Crunch"
+    ],
+    "ganho_estimado_pct": 6.4,
+    "acoes_gastas_pct": 36
+   },
    "fonte_dos_golpes": {
     "Bite": "relembrar Nv 25",
     "Ember": "relembrar Nv 1",
@@ -15807,12 +16147,15 @@
     "Strength": "HM (loja)",
     "SolarBeam": "TM (tmbox)",
     "Fire Blast": "TM (tmbox)",
+    "Swift": "TM (minitmbox)",
     "Faint Attack": "relembrar Nv 37",
+    "Sludge Bomb": "TM (tmbox)",
     "Pursuit": "TM (minitmbox)",
     "Iron Tail": "TM (tmbox)",
     "Crunch": "relembrar Nv 49",
     "Shadow Ball": "TM (tmbox)",
-    "Overheat": "TM (tmbox)"
+    "Overheat": "TM (tmbox)",
+    "Howl": "relembrar Nv 1"
    }
   },
   {
@@ -15838,8 +16181,8 @@
     "Skarmory"
    ],
    "lendario": false,
-   "nota_farm_0a100": 47,
-   "nota_pvp_0a100": 41,
+   "nota_farm_0a100": 45,
+   "nota_pvp_0a100": 40,
    "nota_tanque_0a100": 37,
    "farm": {
     "cacas_de_referencia": [
@@ -15886,8 +16229,8 @@
       "nome": "Steel Wing"
      },
      {
-      "id": 332,
-      "nome": "Aerial Ace"
+      "id": 64,
+      "nome": "Peck"
      },
      {
       "id": 314,
@@ -15901,15 +16244,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Fly",
-      "ganho_pct": 14.1
-     },
-     {
-      "tm": "Aerial Ace",
-      "ganho_pct": 4.9
-     },
-     {
-      "tm": "Pursuit",
-      "ganho_pct": 3.8
+      "ganho_pct": 2.9
      }
     ]
    },
@@ -16129,10 +16464,10 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Adamant",
+     "melhor": "Brave",
      "sobe": "atk",
-     "desce": "spa",
-     "ganho_pct": 2.7
+     "desce": "spe",
+     "ganho_pct": 2.5
     },
     "pvp": {
      "melhor": "Adamant",
@@ -16141,12 +16476,22 @@
      "ganho_pct": 10.1
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Aerial Ace",
+     "Steel Wing",
+     "Fly"
+    ],
+    "ganho_estimado_pct": -6.3,
+    "acoes_gastas_pct": 30
+   },
    "fonte_dos_golpes": {
     "Cut": "HM (loja)",
     "Fly": "HM (loja)",
     "Fury Attack": "relembrar Nv 26",
     "Peck": "relembrar Nv 1",
+    "Agility": "relembrar Nv 16",
     "Swift": "relembrar Nv 13",
     "Mud-Slap": "TM (minitmbox)",
     "Steel Wing": "relembrar Nv 32",
@@ -16180,7 +16525,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 41,
-   "nota_pvp_0a100": 43,
+   "nota_pvp_0a100": 41,
    "nota_tanque_0a100": 100,
    "farm": {
     "cacas_de_referencia": [
@@ -16525,8 +16870,8 @@
     "Sharpedo"
    ],
    "lendario": false,
-   "nota_farm_0a100": 82,
-   "nota_pvp_0a100": 99,
+   "nota_farm_0a100": 76,
+   "nota_pvp_0a100": 95,
    "nota_tanque_0a100": 15,
    "farm": {
     "cacas_de_referencia": [
@@ -16581,8 +16926,8 @@
       "nome": "Waterfall"
      },
      {
-      "id": 58,
-      "nome": "Ice Beam"
+      "id": 70,
+      "nome": "Strength"
      }
     ],
     "tm_que_mais_ajuda": [
@@ -16819,7 +17164,7 @@
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 2.7
+     "ganho_pct": 0.6
     },
     "pvp": {
      "melhor": "Lonely",
@@ -16828,7 +17173,16 @@
      "ganho_pct": 7.2
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Agility",
+    "com": [
+     "Crunch",
+     "Waterfall",
+     "Surf"
+    ],
+    "ganho_estimado_pct": -14.5,
+    "acoes_gastas_pct": 27
+   },
    "fonte_dos_golpes": {
     "Take Down": "relembrar Nv 31",
     "Bite": "relembrar Nv 1",
@@ -16837,6 +17191,7 @@
     "Blizzard": "TM (tmbox)",
     "Strength": "HM (loja)",
     "Earthquake": "TM (tmbox)",
+    "Agility": "relembrar Nv 43",
     "Waterfall": "HM (loja)",
     "Skull Bash": "relembrar Nv 48",
     "Slash": "relembrar Nv 33",
@@ -16870,7 +17225,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 62,
-   "nota_pvp_0a100": 54,
+   "nota_pvp_0a100": 53,
    "nota_tanque_0a100": 40,
    "farm": {
     "cacas_de_referencia": [
@@ -16917,12 +17272,12 @@
       "nome": "Dragon Claw"
      },
      {
-      "id": 143,
-      "nome": "Sky Attack"
-     },
-     {
       "id": 53,
       "nome": "Flamethrower"
+     },
+     {
+      "id": 143,
+      "nome": "Sky Attack"
      },
      {
       "id": 89,
@@ -16931,16 +17286,16 @@
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Earthquake",
-      "ganho_pct": 21.7
+      "tm": "Dragon Claw",
+      "ganho_pct": 18.9
      },
      {
       "tm": "Flamethrower",
-      "ganho_pct": 20.9
+      "ganho_pct": 17.6
      },
      {
-      "tm": "Dragon Claw",
-      "ganho_pct": 18.2
+      "tm": "Earthquake",
+      "ganho_pct": 16.1
      }
     ]
    },
@@ -17163,7 +17518,7 @@
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 5.6
+     "ganho_pct": 11.1
     },
     "pvp": {
      "melhor": "Lonely",
@@ -17179,7 +17534,7 @@
      "Dragon Claw",
      "Sky Attack"
     ],
-    "ganho_estimado_pct": 24.4,
+    "ganho_estimado_pct": 107.1,
     "acoes_gastas_pct": 19
    },
    "fonte_dos_golpes": {
@@ -17226,8 +17581,8 @@
     "Armaldo"
    ],
    "lendario": false,
-   "nota_farm_0a100": 53,
-   "nota_pvp_0a100": 56,
+   "nota_farm_0a100": 49,
+   "nota_pvp_0a100": 50,
    "nota_tanque_0a100": 37,
    "farm": {
     "cacas_de_referencia": [
@@ -17260,8 +17615,8 @@
       "nome": "Rock Blast"
      },
      {
-      "id": 163,
-      "nome": "Slash"
+      "id": 10,
+      "nome": "Scratch"
      },
      {
       "id": 246,
@@ -17269,6 +17624,10 @@
      }
     ],
     "com_tm": [
+     {
+      "id": 232,
+      "nome": "Metal Claw"
+     },
      {
       "id": 231,
       "nome": "Iron Tail"
@@ -17278,10 +17637,6 @@
       "nome": "Aerial Ace"
      },
      {
-      "id": 350,
-      "nome": "Rock Blast"
-     },
-     {
       "id": 89,
       "nome": "Earthquake"
      }
@@ -17289,15 +17644,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Earthquake",
-      "ganho_pct": 25.4
+      "ganho_pct": 53.1
      },
      {
       "tm": "Iron Tail",
-      "ganho_pct": 18.9
+      "ganho_pct": 38.1
      },
      {
-      "tm": "Aerial Ace",
-      "ganho_pct": 6.5
+      "tm": "Strength",
+      "ganho_pct": 10.2
      }
     ]
    },
@@ -17312,15 +17667,19 @@
       "nome": "Rock Blast"
      },
      {
-      "id": 232,
-      "nome": "Metal Claw"
-     },
-     {
       "id": 246,
       "nome": "AncientPower"
+     },
+     {
+      "id": 210,
+      "nome": "Fury Cutter"
      }
     ],
     "com_tm": [
+     {
+      "id": 232,
+      "nome": "Metal Claw"
+     },
      {
       "id": 350,
       "nome": "Rock Blast"
@@ -17330,10 +17689,6 @@
       "nome": "Brick Break"
      },
      {
-      "id": 70,
-      "nome": "Strength"
-     },
-     {
       "id": 89,
       "nome": "Earthquake"
      }
@@ -17341,15 +17696,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Earthquake",
-      "ganho_pct": 23.1
+      "ganho_pct": 15
      },
      {
       "tm": "Brick Break",
-      "ganho_pct": 12.6
+      "ganho_pct": 9.4
      },
      {
       "tm": "Strength",
-      "ganho_pct": 10.1
+      "ganho_pct": 3.7
      }
     ],
     "contra_tipo": [
@@ -17517,16 +17872,16 @@
    },
    "natureza": {
     "farm": {
-     "melhor": "Naughty",
+     "melhor": "Brave",
      "sobe": "atk",
-     "desce": "spd",
-     "ganho_pct": 4.7
+     "desce": "spe",
+     "ganho_pct": 3
     },
     "pvp": {
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 9.8
+     "ganho_pct": 9.9
     }
    },
    "buff_pvp": null,
@@ -17537,9 +17892,11 @@
     "Strength": "HM (loja)",
     "Earthquake": "TM (tmbox)",
     "Slash": "relembrar Nv 49",
+    "Fury Cutter": "relembrar Nv 43",
     "Iron Tail": "TM (tmbox)",
     "Metal Claw": "relembrar Nv 25",
     "AncientPower": "relembrar Nv 37",
+    "Rock Smash": "HM (loja)",
     "Brick Break": "TM (tmbox)",
     "Aerial Ace": "TM (tmbox)",
     "Rock Blast": "relembrar Nv 55",
@@ -17570,7 +17927,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 41,
-   "nota_pvp_0a100": 46,
+   "nota_pvp_0a100": 44,
    "nota_tanque_0a100": 38,
    "farm": {
     "cacas_de_referencia": [
@@ -17680,7 +18037,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Shadow Ball",
-      "ganho_pct": 4.4
+      "ganho_pct": 4
      }
     ],
     "contra_tipo": [
@@ -17857,7 +18214,7 @@
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 7.5
+     "ganho_pct": 6.3
     }
    },
    "buff_pvp": null,
@@ -17899,7 +18256,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 88,
-   "nota_pvp_0a100": 81,
+   "nota_pvp_0a100": 79,
    "nota_tanque_0a100": 23,
    "farm": {
     "cacas_de_referencia": [
@@ -17961,7 +18318,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 9.4
+      "ganho_pct": 8.9
      }
     ]
    },
@@ -17972,16 +18329,16 @@
       "nome": "Bite"
      },
      {
-      "id": 209,
-      "nome": "Spark"
-     },
-     {
       "id": 87,
       "nome": "Thunder"
      },
      {
       "id": 435,
       "nome": "Discharge"
+     },
+     {
+      "id": 98,
+      "nome": "Quick Attack"
      }
     ],
     "com_tm": [
@@ -18005,15 +18362,7 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Thunderbolt",
-      "ganho_pct": 24.8
-     },
-     {
-      "tm": "Strength",
-      "ganho_pct": 2.4
-     },
-     {
-      "tm": "Iron Tail",
-      "ganho_pct": 1.6
+      "ganho_pct": 13.9
      }
     ],
     "contra_tipo": [
@@ -18184,7 +18533,7 @@
      "melhor": "Modest",
      "sobe": "spa",
      "desce": "atk",
-     "ganho_pct": 13.7
+     "ganho_pct": 10.9
     },
     "pvp": {
      "melhor": "Mild",
@@ -18193,7 +18542,16 @@
      "ganho_pct": 7.4
     }
    },
-   "buff_pvp": null,
+   "buff_pvp": {
+    "golpe": "Howl",
+    "com": [
+     "Bite",
+     "Spark",
+     "Quick Attack"
+    ],
+    "ganho_estimado_pct": -9.9,
+    "acoes_gastas_pct": 34
+   },
    "fonte_dos_golpes": {
     "Tackle": "relembrar Nv 1",
     "Bite": "relembrar Nv 33",
@@ -18205,6 +18563,7 @@
     "Swift": "TM (minitmbox)",
     "Spark": "relembrar Nv 20",
     "Iron Tail": "TM (tmbox)",
+    "Howl": "relembrar Nv 1",
     "Discharge": "relembrar Nv 32"
    }
   },
@@ -18234,7 +18593,7 @@
    ],
    "lendario": false,
    "nota_farm_0a100": 62,
-   "nota_pvp_0a100": 51,
+   "nota_pvp_0a100": 47,
    "nota_tanque_0a100": 45,
    "farm": {
     "cacas_de_referencia": [
@@ -18296,15 +18655,15 @@
     "tm_que_mais_ajuda": [
      {
       "tm": "Ice Punch",
-      "ganho_pct": 24.1
+      "ganho_pct": 21.6
      },
      {
       "tm": "ThunderPunch",
-      "ganho_pct": 24.1
+      "ganho_pct": 21.6
      },
      {
       "tm": "Fire Punch",
-      "ganho_pct": 16.7
+      "ganho_pct": 13.8
      }
     ]
    },
@@ -18329,6 +18688,10 @@
     ],
     "com_tm": [
      {
+      "id": 232,
+      "nome": "Metal Claw"
+     },
+     {
       "id": 231,
       "nome": "Iron Tail"
      },
@@ -18339,24 +18702,20 @@
      {
       "id": 337,
       "nome": "Dragon Claw"
-     },
-     {
-      "id": 280,
-      "nome": "Brick Break"
      }
     ],
     "tm_que_mais_ajuda": [
      {
-      "tm": "Earthquake",
-      "ganho_pct": 12.1
-     },
-     {
       "tm": "Ice Punch",
-      "ganho_pct": 6.5
+      "ganho_pct": 3.9
      },
      {
       "tm": "ThunderPunch",
-      "ganho_pct": 5.8
+      "ganho_pct": 3.2
+     },
+     {
+      "tm": "Dragon Claw",
+      "ganho_pct": 2.2
      }
     ],
     "contra_tipo": [
@@ -18527,13 +18886,13 @@
      "melhor": "Naughty",
      "sobe": "atk",
      "desce": "spd",
-     "ganho_pct": 1.7
+     "ganho_pct": 5.6
     },
     "pvp": {
      "melhor": "Adamant",
      "sobe": "atk",
      "desce": "spa",
-     "ganho_pct": 9.7
+     "ganho_pct": 9.8
     }
    },
    "buff_pvp": null,
